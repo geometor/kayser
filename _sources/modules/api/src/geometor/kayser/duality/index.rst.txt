@@ -1,0 +1,259 @@
+src.geometor.kayser.duality
+===========================
+
+.. py:module:: src.geometor.kayser.duality
+
+.. autoapi-nested-parse::
+
+   Projective *Dur*/*Moll* reciprocal duality and harmonic conjugate cross-ratios.
+
+   Formalizes the exact projective involution :math:`\iota(p / q) = q / p` on
+   :math:`\mathbb{P}^1(\mathbb{Q}^+)` that exchanges the overtone **Major (*Dur*)**
+   triad :math:`4 : 5 : 6` (:math:`1, 5/4, 3/2`) with the undertone **Minor (*Moll*)**
+   reciprocal triad :math:`1/4 : 1/5 : 1/6 = 15 : 12 : 10` (:math:`1, 6/5, 3/2` under
+   ascending root normalization), together with exact monochord transversal intersections
+   and projective harmonic conjugate quadruples :math:`(A, B; C, D) = -1` bridging
+   Nicomachus of Gerasa, Karl Georg Christian von Staudt, and Felix Klein.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kayser.duality.DurMollDualityProof
+   src.geometor.kayser.duality.HarmonicMeansResult
+   src.geometor.kayser.duality.MonochordTransversalResult
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.duality.reciprocal_involution
+   src.geometor.kayser.duality.diamond_mirror_involution
+   src.geometor.kayser.duality.clear_reciprocal_ratios
+   src.geometor.kayser.duality.prove_dur_moll_duality
+   src.geometor.kayser.duality.compute_harmonic_means
+   src.geometor.kayser.duality.monochord_harmonic_conjugate
+   src.geometor.kayser.duality.verify_transversal_invariance
+
+
+Module Contents
+---------------
+
+.. py:class:: DurMollDualityProof
+
+   Exact algebraic verification of overtone *Dur* vs undertone *Moll* polarity.
+
+
+   .. py:attribute:: major_integers
+      :type:  tuple[sympy.Integer, sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: major_ratios
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: major_steps
+      :type:  tuple[sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: reciprocal_raw
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: minor_integers_descending
+      :type:  tuple[sympy.Integer, sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: minor_integers_ascending
+      :type:  tuple[sympy.Integer, sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: minor_ratios
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: minor_steps
+      :type:  tuple[sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: involution_of_major
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: involution_octave_normalized
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: involution_is_self_inverse
+      :type:  bool
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: HarmonicMeansResult
+
+   Pythagorean arithmetic, geometric-squared, and harmonic means between exact endpoints.
+
+
+   .. py:attribute:: a
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: b
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: arithmetic_mean
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: harmonic_mean
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: geometric_mean_squared
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: product_identity_holds
+      :type:  bool
+
+
+   .. py:attribute:: cross_ratio_value
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: is_harmonic_range
+      :type:  bool
+
+
+.. py:class:: MonochordTransversalResult
+
+   Exact projective invariance of cross-ratio across a Lambdoma ray pencil transversal.
+
+
+   .. py:attribute:: ray_ratios
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: transversal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: intersection_points
+      :type:  tuple[sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point]
+
+
+   .. py:attribute:: cross_ratio_value
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: is_harmonic
+      :type:  bool
+
+
+.. py:function:: reciprocal_involution(ratio: sympy.Rational | sympy.Integer | int) -> sympy.Rational
+
+   Apply the exact projective reciprocal involution :math:`\iota(p / q) = q / p`.
+
+   :param ratio: Positive exact integer or :class:`sympy.Rational`.
+
+   :returns: Exact reciprocal :class:`sympy.Rational`.
+
+   :raises TypeError: If ``ratio`` contains any floating-point value.
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: diamond_mirror_involution(x: sympy.Integer | int, y: sympy.Integer | int) -> tuple[sympy.Integer, sympy.Integer]
+
+   Reflect diamond Lambdoma coordinates :math:`(x, y) \mapsto (-x, y)` across :math:`p = q`.
+
+   Since :math:`x = p - q` and :math:`y = p + q`, swapping :math:`(p, q) \leftrightarrow (q, p)`
+   acts on the diamond embedding as exact horizontal reflection :math:`(-x, y)`.
+
+   :param x: Exact integer horizontal coordinate :math:`p - q`.
+   :param y: Exact integer vertical depth :math:`p + q`.
+
+   :returns: Reflected exact coordinate pair ``(-sp.Integer(x), sp.Integer(y))``.
+
+
+.. py:function:: clear_reciprocal_ratios(values: tuple[int | sympy.Integer | sympy.Rational, ...]) -> tuple[sympy.Integer, ...]
+
+   Clear denominators of :math:`1/v_1 : 1/v_2 : \dots : 1/v_k` to primitive integers.
+
+   :param values: Tuple of positive exact integers or rationals.
+
+   :returns: Primitive positive :class:`sympy.Integer` tuple proportional to ``(1/v_i)``.
+
+
+.. py:function:: prove_dur_moll_duality() -> DurMollDualityProof
+
+   Prove symbolically the projective duality of the *Dur* (Major) and *Moll* (Minor) triads.
+
+   Verifies that:
+
+   1. The overtone major triad :math:`4 : 5 : 6` normalizes to :math:`(1, 5/4, 3/2)` with
+      interval steps :math:`(5/4, 6/5)`.
+   2. Applying :math:`\iota(r) = 1/r` yields :math:`1/4 : 1/5 : 1/6 = 15 : 12 : 10`, whose
+      ascending ordering :math:`10 : 12 : 15` normalizes to :math:`(1, 6/5, 3/2)` with
+      reversed interval steps :math:`(6/5, 5/4)`.
+   3. Transposing the octave-normalized mirror :math:`(1, 8/5, 4/3)` by the fourth factor
+      :math:`3/4` reproduces :math:`(1, 6/5, 3/2)` identically.
+
+   :returns: Verified :class:`DurMollDualityProof` dataclass.
+
+
+.. py:function:: compute_harmonic_means(a: sympy.Rational | int = 1, b: sympy.Rational | int = 2) -> HarmonicMeansResult
+
+   Compute exact arithmetic, geometric-squared, and harmonic means of ``a`` and ``b``.
+
+   For the canonical octave :math:`a = 1, b = 2` (or Nicomachus's *perfect proportion*
+   :math:`6 : 8 :: 9 : 12`), verifies :math:`M_A \cdot M_H = a b` and proves that the
+   monochord quadruple :math:`(a, b; M_H, 0)` has exact projective cross-ratio :math:`-1`.
+
+   :param a: First positive exact endpoint (default ``1``).
+   :param b: Second positive exact endpoint (default ``2``).
+
+   :returns: Exact :class:`HarmonicMeansResult`.
+
+
+.. py:function:: monochord_harmonic_conjugate(a: sympy.Rational | int, b: sympy.Rational | int, c: sympy.Rational | int) -> sympy.Rational
+
+   Compute the unique fourth harmonic conjugate :math:`d` with :math:`(a, b; c, d) = -1`.
+
+   Solves the exact Möbius equation :math:`\frac{(c - a)(d - b)}{(c - b)(d - a)} = -1`,
+   giving :math:`d = \frac{2ab - c(a + b)}{a + b - 2c}`.
+
+   :param a: First base coordinate on the monochord line.
+   :param b: Second base coordinate on the monochord line.
+   :param c: Third collinear point (must not equal the midpoint :math:`(a + b) / 2`).
+
+   :returns: Exact fourth harmonic conjugate :class:`sympy.Rational`.
+
+   :raises ValueError: If ``c == (a + b) / 2`` (whose harmonic conjugate lies at infinity).
+
+
+.. py:function:: verify_transversal_invariance(ray_ratios: tuple[sympy.Rational | int, sympy.Rational | int, sympy.Rational | int, sympy.Rational | int] = (sp.Rational(1, 1), sp.Rational(2, 1), sp.Rational(4, 3), sp.Rational(0, 1)), transversal_sum: sympy.Rational | int = 12) -> MonochordTransversalResult
+
+   Intersect four Lambdoma rays from :math:`(0, 0)` with diamond transversal :math:`p + q = S`.
+
+   Demonstrates Staudt's projective invariance: a ray of ratio :math:`r = p / q` has diamond
+   coordinates :math:`(x, y) = (p - q, p + q)`, so intersecting it with the horizontal
+   monochord transversal :math:`y = S` yields the exact point
+   :math:`P(r) = \left(S \frac{r - 1}{r + 1},\; S\right)`. Because
+   :math:`r \mapsto \frac{r - 1}{r + 1}` is a Möbius transformation, it preserves the
+   exact cross-ratio :math:`(r_1, r_2; r_3, r_4)` for every :math:`S > 0`.
+
+   :param ray_ratios: Four distinct non-negative rational ray values :math:`(r_1, r_2, r_3, r_4)`.
+   :param transversal_sum: Positive diamond depth :math:`S = p + q` (default ``12``).
+
+   :returns: Exact :class:`MonochordTransversalResult`.
+
+

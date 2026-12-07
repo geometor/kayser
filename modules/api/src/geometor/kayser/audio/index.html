@@ -1,0 +1,381 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>src.geometor.kayser.audio — Harmonik and The Lambdoma • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/kayser/modules/api/src/geometor/kayser/audio/" />
+  <meta name="description" content="Exact rational just-intonation tuning engine (Scala .scl, MIDI SMF0, 16-bit WAV)." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="src.geometor.kayser.audio — Harmonik and The Lambdoma • GEOMETOR" />
+  <meta property="og:description" content="Exact rational just-intonation tuning engine (Scala .scl, MIDI SMF0, 16-bit WAV)." />
+  <meta property="og:url" content="https://geometor.github.io/kayser/modules/api/src/geometor/kayser/audio/" />
+  <meta property="og:image" content="https://geometor.github.io/kayser/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Harmonik and The Lambdoma — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="src.geometor.kayser.audio — Harmonik and The Lambdoma • GEOMETOR" />
+  <meta name="twitter:description" content="Exact rational just-intonation tuning engine (Scala .scl, MIDI SMF0, 16-bit WAV)." />
+  <meta name="twitter:image" content="https://geometor.github.io/kayser/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Harmonik and The Lambdoma — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/custom.css?v=53e6dcd8" />
+  <link rel="stylesheet" href="../../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../../index.html" title="Home">
+        <img src="../../../../../../_static/logo.png" class="logo" alt="GEOMETOR kayser"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">kayser</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../../catalog/index.html"  >Harmonik and The Lambdoma</a>
+        </li>
+        <li>
+          <a href="../../../../../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../../../../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../../../../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../../../../index.html" class="is-active" aria-selected="true" >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../index.html">src.geometor.kayser</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">src.geometor.kayser.audio</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-src.geometor.kayser.audio">
+        <span id="src-geometor-kayser-audio"></span><h1>src.geometor.kayser.audio<a class="headerlink" href="#module-src.geometor.kayser.audio" title="Link to this heading">¶</a></h1>
+        <p>Exact rational just-intonation tuning engine (Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code>, MIDI SMF0, 16-bit WAV).</p>
+        <p>Maintains every pitch ratio as an exact positive <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.Rational</span></code> throughout scale
+        generation, Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code> export, and frequency/harmonic specification, deferring floating-point
+        conversion strictly to final hardware serialization boundaries (14-bit MIDI pitch-bend offsets
+        and 16-bit PCM WAV sample phases).</p>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.JUST_MAJOR_TRIAD" title="src.geometor.kayser.audio.JUST_MAJOR_TRIAD"><code class="xref py py-obj docutils literal notranslate"><span class="pre">JUST_MAJOR_TRIAD</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.JUST_MINOR_TRIAD" title="src.geometor.kayser.audio.JUST_MINOR_TRIAD"><code class="xref py py-obj docutils literal notranslate"><span class="pre">JUST_MINOR_TRIAD</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.PTOLEMAIC_DIATONIC_SCALE" title="src.geometor.kayser.audio.PTOLEMAIC_DIATONIC_SCALE"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PTOLEMAIC_DIATONIC_SCALE</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.lambdoma_scale_ratios" title="src.geometor.kayser.audio.lambdoma_scale_ratios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">lambdoma_scale_ratios</span></code></a>([order]) → list[sympy.Rational]</p></td>
+        <td><p>Extract the unique sorted octave-reduced ratios in <span class="math notranslate nohighlight">\((1, 2]\)</span> from a Lambdoma.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.export_scala_scl" title="src.geometor.kayser.audio.export_scala_scl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_scala_scl</span></code></a>(ratios, *[, name, description]) → str</p></td>
+        <td><p>Serialize exact rational pitch ratios to a valid Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code> tuning file string.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.midi_note_and_pitch_bend" title="src.geometor.kayser.audio.midi_note_and_pitch_bend"><code class="xref py py-obj docutils literal notranslate"><span class="pre">midi_note_and_pitch_bend</span></code></a>(ratio, *[, root_midi, ...]) → tuple[int, int]</p></td>
+        <td><p>Convert an exact rational ratio to nearest MIDI note and 14-bit pitch-bend word.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.export_midi_bytes" title="src.geometor.kayser.audio.export_midi_bytes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_midi_bytes</span></code></a>(ratios, *[, root_midi, tempo_bpm, ...]) → bytes</p></td>
+        <td><p>Export exact just-intonation ratios as a Standard MIDI File (SMF Format 0).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kayser.audio.export_wav_bytes" title="src.geometor.kayser.audio.export_wav_bytes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_wav_bytes</span></code></a>(ratios, *[, base_hz, duration_ms, ...]) → bytes</p></td>
+        <td><p>Synthesize exact rational just-intonation chords or scales as 16-bit mono PCM WAV.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.JUST_MAJOR_TRIAD">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">JUST_MAJOR_TRIAD</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.JUST_MAJOR_TRIAD" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.JUST_MINOR_TRIAD">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">JUST_MINOR_TRIAD</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.JUST_MINOR_TRIAD" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.PTOLEMAIC_DIATONIC_SCALE">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">PTOLEMAIC_DIATONIC_SCALE</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.PTOLEMAIC_DIATONIC_SCALE" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.lambdoma_scale_ratios">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">lambdoma_scale_ratios</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">8</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.lambdoma_scale_ratios" title="Link to this definition">¶</a></dt>
+        <dd><p>Extract the unique sorted octave-reduced ratios in <span class="math notranslate nohighlight">\((1, 2]\)</span> from a Lambdoma.</p>
+        <p>Collects all distinct <em>Tonwertstrahlen</em> ratios from an <span class="math notranslate nohighlight">\(N \times N\)</span> Lambdoma,
+        reduces each into <span class="math notranslate nohighlight">\([1, 2)\)</span>, discards unison <code class="docutils literal notranslate"><span class="pre">1/1</span></code>, and appends octave closure
+        <code class="docutils literal notranslate"><span class="pre">2/1</span></code> to form a canonical Scala-compatible just-intonation scale.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>order</strong> – Lambdoma lattice order <span class="math notranslate nohighlight">\(N \ge 2\)</span> (default <code class="docutils literal notranslate"><span class="pre">8</span></code>).</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Strictly ascending list of exact <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.Rational</span></code> scale degrees ending at <code class="docutils literal notranslate"><span class="pre">2/1</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.export_scala_scl">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">export_scala_scl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ratios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Integer</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'kayser_lambdoma'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">description</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'Exact</span> <span class="pre">rational</span> <span class="pre">Lambdoma</span> <span class="pre">just-intonation</span> <span class="pre">scale</span> <span class="pre">(geometor.kayser)'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.export_scala_scl" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize exact rational pitch ratios to a valid Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code> tuning file string.</p>
+        <p>Per the Scala specification, unison <code class="docutils literal notranslate"><span class="pre">1/1</span></code> is implicit and omitted from the degree lines,
+        while every scale degree is emitted as an exact integer fraction <code class="docutils literal notranslate"><span class="pre">p/q</span></code> (including
+        explicit <code class="docutils literal notranslate"><span class="pre">/1</span></code> for integer ratios such as <code class="docutils literal notranslate"><span class="pre">2/1</span></code>).</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>ratios</strong> – Positive exact rational pitch ratios.</p></li>
+        <li><p><strong>name</strong> – Scale identifier used in the <code class="docutils literal notranslate"><span class="pre">!</span> <span class="pre">&lt;name&gt;.scl</span></code> comment header.</p></li>
+        <li><p><strong>description</strong> – Single-line scale description required by Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Complete Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code> text terminated by a trailing newline.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.midi_note_and_pitch_bend">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">midi_note_and_pitch_bend</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ratio</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.Rational</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Integer</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">root_midi</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">60</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bend_range_semitones</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">2</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.midi_note_and_pitch_bend" title="Link to this definition">¶</a></dt>
+        <dd><p>Convert an exact rational ratio to nearest MIDI note and 14-bit pitch-bend word.</p>
+        <p>Floating-point <code class="docutils literal notranslate"><span class="pre">math.log2</span></code> is applied exclusively at this hardware serialization
+        boundary to compute the nearest 12-TET MIDI note <code class="docutils literal notranslate"><span class="pre">0..127</span></code> and signed pitch-bend offset
+        centered at <code class="docutils literal notranslate"><span class="pre">8192</span></code> (<code class="docutils literal notranslate"><span class="pre">0x2000</span></code>) over <code class="docutils literal notranslate"><span class="pre">+/-</span> <span class="pre">bend_range_semitones</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>ratio</strong> – Positive exact rational pitch ratio relative to <code class="docutils literal notranslate"><span class="pre">root_midi</span></code>.</p></li>
+        <li><p><strong>root_midi</strong> – Reference MIDI note number for <code class="docutils literal notranslate"><span class="pre">1/1</span></code> (default <code class="docutils literal notranslate"><span class="pre">60</span></code> = middle C).</p></li>
+        <li><p><strong>bend_range_semitones</strong> – Pitch-bend wheel half-range in semitones (default <code class="docutils literal notranslate"><span class="pre">2</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Tuple <code class="docutils literal notranslate"><span class="pre">(midi_note,</span> <span class="pre">pitch_bend_14bit)</span></code> with <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">midi_note</span> <span class="pre">&lt;=</span> <span class="pre">127</span></code> and
+        <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">pitch_bend_14bit</span> <span class="pre">&lt;=</span> <span class="pre">16383</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.export_midi_bytes">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">export_midi_bytes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ratios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Integer</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">root_midi</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">60</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tempo_bpm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">96</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ticks_per_quarter</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">480</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">note_beats</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">chord</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bytes</span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.export_midi_bytes" title="Link to this definition">¶</a></dt>
+        <dd><p>Export exact just-intonation ratios as a Standard MIDI File (SMF Format 0).</p>
+        <p>When <code class="docutils literal notranslate"><span class="pre">chord=False</span></code>, emits sequential notes on channel 0 with exact 14-bit pitch-bend
+        messages before each Note On. When <code class="docutils literal notranslate"><span class="pre">chord=True</span></code>, assigns distinct voices to separate
+        MIDI channels (skipping percussion channel 9) so simultaneous chord tones retain
+        independent exact microtonal pitch-bend offsets.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>ratios</strong> – Positive exact rational pitch ratios.</p></li>
+        <li><p><strong>root_midi</strong> – MIDI note number for <code class="docutils literal notranslate"><span class="pre">1/1</span></code> (default <code class="docutils literal notranslate"><span class="pre">60</span></code>).</p></li>
+        <li><p><strong>tempo_bpm</strong> – Tempo in beats per minute (default <code class="docutils literal notranslate"><span class="pre">96</span></code>).</p></li>
+        <li><p><strong>ticks_per_quarter</strong> – MIDI PPQN resolution (default <code class="docutils literal notranslate"><span class="pre">480</span></code>).</p></li>
+        <li><p><strong>note_beats</strong> – Duration in quarter-note beats per note or chord (default <code class="docutils literal notranslate"><span class="pre">1</span></code>).</p></li>
+        <li><p><strong>chord</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, sound all ratios simultaneously across separate MIDI channels.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Complete Standard MIDI File (SMF Type 0) byte stream.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kayser.audio.export_wav_bytes">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kayser.audio.</span></span><span class="sig-name descname"><span class="pre">export_wav_bytes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ratios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Integer</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_hz</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.Rational</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Integer</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">256</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">duration_ms</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">800</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sample_rate</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">44100</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">harmonics</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">((1,</span> <span class="pre">sp.Rational(1,</span> <span class="pre">1)),</span> <span class="pre">(2,</span> <span class="pre">sp.Rational(1,</span> <span class="pre">3)),</span> <span class="pre">(3,</span> <span class="pre">sp.Rational(1,</span> <span class="pre">6)))</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">chord</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bytes</span></span></span><a class="headerlink" href="#src.geometor.kayser.audio.export_wav_bytes" title="Link to this definition">¶</a></dt>
+        <dd><p>Synthesize exact rational just-intonation chords or scales as 16-bit mono PCM WAV.</p>
+        <p>All input pitch ratios, fundamental reference frequency <code class="docutils literal notranslate"><span class="pre">base_hz</span></code> (default
+        <span class="math notranslate nohighlight">\(256\,\mathrm{Hz} = 2^8\,\mathrm{Hz}\)</span>, scientific pitch <span class="math notranslate nohighlight">\(C_4\)</span>), and
+        additive harmonic weights must be exact integers or <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.Rational</span></code> values;
+        conversion to floating-point sample phases occurs strictly at final PCM synthesis.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>ratios</strong> – Positive exact rational pitch ratios.</p></li>
+        <li><p><strong>base_hz</strong> – Exact positive fundamental frequency in Hz (default <code class="docutils literal notranslate"><span class="pre">256</span></code>).</p></li>
+        <li><p><strong>duration_ms</strong> – Duration in milliseconds per chord or per sequential tone.</p></li>
+        <li><p><strong>sample_rate</strong> – PCM sample rate in Hz (default <code class="docutils literal notranslate"><span class="pre">44100</span></code>).</p></li>
+        <li><p><strong>harmonics</strong> – Tuple of <code class="docutils literal notranslate"><span class="pre">(partial_index,</span> <span class="pre">exact_amplitude)</span></code> pairs for additive timbre.</p></li>
+        <li><p><strong>chord</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, sum all ratios simultaneously; if <code class="docutils literal notranslate"><span class="pre">False</span></code>, render sequentially.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Complete 16-bit mono RIFF WAVE byte stream.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../../log/26.341-000000/index.html">Complete kayser Exact Symbolic Harmonics Catalog Lab</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../../../../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../../../../../tags/init.html">init</a></li>
+        <li><a href="../../../../../../tags/lambdoma.html">lambdoma</a></li>
+        <li><a href="../../../../../../tags/straightedge.html">straightedge</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../../categories/catalog.html">catalog</a></li>
+        <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../../../../../connect.html"  >Connect</a></li>
+        <li><a href="../../../../../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../../../../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/kayser" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/kayser/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../../../../../_static/js/lambdoma_audio.js?v=f4dddbcd"></script>
+  <script src="../../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

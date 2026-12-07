@@ -1,0 +1,116 @@
+src.geometor.kayser.teilungskanon
+=================================
+
+.. py:module:: src.geometor.kayser.teilungskanon
+
+.. autoapi-nested-parse::
+
+   Pure straightedge-only *Teilungskanon* (Villard de Honnecourt's harmonic square).
+
+   Implements an exact, **100% straightedge-only** :class:`geometor.model.Model`
+   construction (``auto_intersect=False``, explicit ``model.intersect(...)``, **zero circles**)
+   realizing Villard de Honnecourt's crossed-diagonal harmonic square studied in Hans Kayser's
+   *Ein harmonikaler Teilungs-Kanon* (1946).
+
+   Starting solely from the vertices of the octave double-square
+   :math:`A(0, 0), B(1, 0), C(1, 1), D(0, 1)` with octave extension :math:`E(2, 0), F(2, 1)`:
+
+   1. **Octave bisection (pure line-line incidence)**: Crossing :math:`[DE]` and :math:`[AF]`
+      against diagonals :math:`[AC]` and :math:`[BD]` produces :math:`x = 2/3` cleanly by
+      incidence, whose diagonals then intersect :math:`[DE]` and :math:`[AF]` at
+      :math:`S_2 = (1/2, 3/4)` and :math:`T_2 = (1/2, 1/4)`, defining the exact vertical
+      midline :math:`x = 1/2` and foot :math:`L_2 = (1/2, 0)` without compasses or parallel
+      axioms.
+   2. **Harmonic cascade (:math:`1/k \to 1/(k+1)`)**: Given base foot :math:`L_k = (1/k, 0)`
+      and top point :math:`U_k = (1/k, 1)`, cross-intersections
+      :math:`P_{k+1} = [AC] \cap [D L_k] = (\tfrac{1}{k+1}, \tfrac{1}{k+1})` and
+      :math:`Q_{k+1} = [BD] \cap [A U_k] = (\tfrac{1}{k+1}, \tfrac{k}{k+1})` define the exact
+      vertical line :math:`[P_{k+1} Q_{k+1}]` meeting base :math:`[AB]` at
+      :math:`L_{k+1} = (\tfrac{1}{k+1}, 0)` and top :math:`[DC]` at
+      :math:`U_{k+1} = (\tfrac{1}{k+1}, 1)`.
+   3. **Harmonic range proof**: Every consecutive triple :math:`(L_{k-1}, L_{k+1}; L_k, A)`
+      satisfies the exact projective cross-ratio :math:`-1`.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kayser.teilungskanon.TeilungskanonResult
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.teilungskanon.build_teilungskanon_model
+   src.geometor.kayser.teilungskanon.verify_teilungskanon_invariants
+
+
+Module Contents
+---------------
+
+.. py:class:: TeilungskanonResult
+
+   Verified exact straightedge-only *Teilungskanon* construction bundle.
+
+
+   .. py:attribute:: model
+      :type:  geometor.model.Model
+
+
+   .. py:attribute:: max_n
+      :type:  int
+
+
+   .. py:attribute:: base_points
+      :type:  dict[int, sympy.geometry.Point]
+
+
+   .. py:attribute:: diagonal_points
+      :type:  dict[int, sympy.geometry.Point]
+
+
+   .. py:attribute:: top_points
+      :type:  dict[int, sympy.geometry.Point]
+
+
+   .. py:attribute:: harmonic_cross_ratios
+      :type:  dict[int, sympy.Expr]
+
+
+   .. py:attribute:: circle_count
+      :type:  int
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: build_teilungskanon_model(max_n: int = 6) -> TeilungskanonResult
+
+   Construct Villard's harmonic square up to :math:`1 / n` using straightedge only.
+
+   Uses ``Model(name="teilungskanon", auto_intersect=False)`` and explicit
+   :meth:`~geometor.model.Model.intersect` calls exclusively on lines. Never calls
+   ``construct_circle`` and never introduces floating-point coordinates.
+
+   :param max_n: Maximum harmonic denominator :math:`n \ge 2` (default ``6``).
+
+   :returns: Verified :class:`TeilungskanonResult` containing the exact ``Model`` and proofs.
+
+   :raises ValueError: If ``max_n < 2``.
+
+
+.. py:function:: verify_teilungskanon_invariants(max_n: int = 6) -> bool
+
+   Verify straightedge purity, exact reciprocal coordinates, and harmonic cross-ratios.
+
+   :param max_n: Maximum reciprocal denominator :math:`n \ge 2` to construct and verify.
+
+   :returns: ``True`` iff ``circle_count == 0`` and every exact algebraic check succeeds.
+
+

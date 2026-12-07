@@ -1,0 +1,1157 @@
+src.geometor.kayser
+===================
+
+.. py:module:: src.geometor.kayser
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``geometor.kayser``.
+
+   Exports exact symbolic engines for the Pythagorean Lambdoma (:mod:`~geometor.kayser.lambdoma`),
+   projective *Dur*/*Moll* reciprocal duality (:mod:`~geometor.kayser.duality`), straightedge-only
+   *Teilungskanon* (:mod:`~geometor.kayser.teilungskanon`), Goldschmidt's Law of Complication
+   (:mod:`~geometor.kayser.ektypik`), *Harmonia Plantarum* (:mod:`~geometor.kayser.plantarum`),
+   Paestum Doric temple proportions (:mod:`~geometor.kayser.paestum`), just-intonation audio
+   exporters (:mod:`~geometor.kayser.audio`), and ``.euclid-graphic`` SVG figure renderers
+   (:mod:`~geometor.kayser.figures`).
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/kayser/__main__/index
+   /modules/api/src/geometor/kayser/app/index
+   /modules/api/src/geometor/kayser/audio/index
+   /modules/api/src/geometor/kayser/catalog/index
+   /modules/api/src/geometor/kayser/duality/index
+   /modules/api/src/geometor/kayser/ektypik/index
+   /modules/api/src/geometor/kayser/figures/index
+   /modules/api/src/geometor/kayser/lambdoma/index
+   /modules/api/src/geometor/kayser/paestum/index
+   /modules/api/src/geometor/kayser/plantarum/index
+   /modules/api/src/geometor/kayser/teilungskanon/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.kayser.JUST_MAJOR_TRIAD
+   src.geometor.kayser.JUST_MINOR_TRIAD
+   src.geometor.kayser.PTOLEMAIC_DIATONIC_SCALE
+   src.geometor.kayser.PHI
+   src.geometor.kayser.PHI_INV_SQ
+   src.geometor.kayser.PHI_SQ
+   src.geometor.kayser.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kayser.CatalogEntrySpec
+   src.geometor.kayser.DurMollDualityProof
+   src.geometor.kayser.HarmonicMeansResult
+   src.geometor.kayser.MonochordTransversalResult
+   src.geometor.kayser.ComplicationTerm
+   src.geometor.kayser.EktypikVerification
+   src.geometor.kayser.LambdomaNode
+   src.geometor.kayser.HarmonicProportion
+   src.geometor.kayser.PaestumTempleSpec
+   src.geometor.kayser.FibonacciLambdomaPoint
+   src.geometor.kayser.FloralSymmetryRecord
+   src.geometor.kayser.TeilungskanonResult
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.main
+   src.geometor.kayser.run
+   src.geometor.kayser.export_midi_bytes
+   src.geometor.kayser.export_scala_scl
+   src.geometor.kayser.export_wav_bytes
+   src.geometor.kayser.lambdoma_scale_ratios
+   src.geometor.kayser.midi_note_and_pitch_bend
+   src.geometor.kayser.assert_no_floats
+   src.geometor.kayser.load_catalog_manifest
+   src.geometor.kayser.clear_reciprocal_ratios
+   src.geometor.kayser.compute_harmonic_means
+   src.geometor.kayser.diamond_mirror_involution
+   src.geometor.kayser.monochord_harmonic_conjugate
+   src.geometor.kayser.prove_dur_moll_duality
+   src.geometor.kayser.reciprocal_involution
+   src.geometor.kayser.verify_transversal_invariance
+   src.geometor.kayser.complication_series
+   src.geometor.kayser.crystal_face_spread
+   src.geometor.kayser.mediant_pair
+   src.geometor.kayser.verify_complication_series
+   src.geometor.kayser.generate_all_figures
+   src.geometor.kayser.render_dur_moll_duality_svg
+   src.geometor.kayser.render_ektypik_complication_svg
+   src.geometor.kayser.render_lambdoma_diamond_svg
+   src.geometor.kayser.render_teilungskanon_svg
+   src.geometor.kayser.classify_prime_limit
+   src.geometor.kayser.lambdoma_diamond_coords
+   src.geometor.kayser.lambdoma_lattice
+   src.geometor.kayser.lambdoma_node
+   src.geometor.kayser.lambdoma_ratio_count
+   src.geometor.kayser.octave_reduce
+   src.geometor.kayser.prime_factorization_exponents
+   src.geometor.kayser.prime_limit
+   src.geometor.kayser.tonwertstrahlen
+   src.geometor.kayser.verify_ray_collinearity
+   src.geometor.kayser.get_paestum_temples
+   src.geometor.kayser.temple_harmonic_intervals
+   src.geometor.kayser.verify_paestum_ratios
+   src.geometor.kayser.fibonacci_lambdoma_chain
+   src.geometor.kayser.fibonacci_lambdoma_point
+   src.geometor.kayser.floral_symmetry_catalog
+   src.geometor.kayser.verify_cassini_identity
+   src.geometor.kayser.verify_pentagonal_third_identity
+   src.geometor.kayser.build_teilungskanon_model
+   src.geometor.kayser.verify_teilungskanon_invariants
+
+
+Package Contents
+----------------
+
+.. py:function:: main() -> None
+
+   Console-script entry point.
+
+
+.. py:function:: run(argv: collections.abc.Sequence[str] | None = None) -> int
+
+   Execute the command-line workflow.
+
+   :param argv: Optional sequence of CLI arguments (defaults to empty list when ``None``).
+
+   :returns: Exit code (``0`` on success, non-zero if verification fails).
+
+
+.. py:data:: JUST_MAJOR_TRIAD
+   :type:  tuple[sympy.Rational, ...]
+
+.. py:data:: JUST_MINOR_TRIAD
+   :type:  tuple[sympy.Rational, ...]
+
+.. py:data:: PTOLEMAIC_DIATONIC_SCALE
+   :type:  tuple[sympy.Rational, ...]
+
+.. py:function:: export_midi_bytes(ratios: collections.abc.Sequence[sympy.Rational | sympy.Integer | int], *, root_midi: int = 60, tempo_bpm: int = 96, ticks_per_quarter: int = 480, note_beats: int = 1, chord: bool = False) -> bytes
+
+   Export exact just-intonation ratios as a Standard MIDI File (SMF Format 0).
+
+   When ``chord=False``, emits sequential notes on channel 0 with exact 14-bit pitch-bend
+   messages before each Note On. When ``chord=True``, assigns distinct voices to separate
+   MIDI channels (skipping percussion channel 9) so simultaneous chord tones retain
+   independent exact microtonal pitch-bend offsets.
+
+   :param ratios: Positive exact rational pitch ratios.
+   :param root_midi: MIDI note number for ``1/1`` (default ``60``).
+   :param tempo_bpm: Tempo in beats per minute (default ``96``).
+   :param ticks_per_quarter: MIDI PPQN resolution (default ``480``).
+   :param note_beats: Duration in quarter-note beats per note or chord (default ``1``).
+   :param chord: If ``True``, sound all ratios simultaneously across separate MIDI channels.
+
+   :returns: Complete Standard MIDI File (SMF Type 0) byte stream.
+
+
+.. py:function:: export_scala_scl(ratios: collections.abc.Sequence[sympy.Rational | sympy.Integer | int], *, name: str = 'kayser_lambdoma', description: str = 'Exact rational Lambdoma just-intonation scale (geometor.kayser)') -> str
+
+   Serialize exact rational pitch ratios to a valid Scala ``.scl`` tuning file string.
+
+   Per the Scala specification, unison ``1/1`` is implicit and omitted from the degree lines,
+   while every scale degree is emitted as an exact integer fraction ``p/q`` (including
+   explicit ``/1`` for integer ratios such as ``2/1``).
+
+   :param ratios: Positive exact rational pitch ratios.
+   :param name: Scale identifier used in the ``! <name>.scl`` comment header.
+   :param description: Single-line scale description required by Scala ``.scl``.
+
+   :returns: Complete Scala ``.scl`` text terminated by a trailing newline.
+
+
+.. py:function:: export_wav_bytes(ratios: collections.abc.Sequence[sympy.Rational | sympy.Integer | int], *, base_hz: sympy.Rational | sympy.Integer | int = 256, duration_ms: int = 800, sample_rate: int = 44100, harmonics: tuple[tuple[int, sympy.Rational], ...] = ((1, sp.Rational(1, 1)), (2, sp.Rational(1, 3)), (3, sp.Rational(1, 6))), chord: bool = True) -> bytes
+
+   Synthesize exact rational just-intonation chords or scales as 16-bit mono PCM WAV.
+
+   All input pitch ratios, fundamental reference frequency ``base_hz`` (default
+   :math:`256\,\mathrm{Hz} = 2^8\,\mathrm{Hz}`, scientific pitch :math:`C_4`), and
+   additive harmonic weights must be exact integers or :class:`sympy.Rational` values;
+   conversion to floating-point sample phases occurs strictly at final PCM synthesis.
+
+   :param ratios: Positive exact rational pitch ratios.
+   :param base_hz: Exact positive fundamental frequency in Hz (default ``256``).
+   :param duration_ms: Duration in milliseconds per chord or per sequential tone.
+   :param sample_rate: PCM sample rate in Hz (default ``44100``).
+   :param harmonics: Tuple of ``(partial_index, exact_amplitude)`` pairs for additive timbre.
+   :param chord: If ``True``, sum all ratios simultaneously; if ``False``, render sequentially.
+
+   :returns: Complete 16-bit mono RIFF WAVE byte stream.
+
+
+.. py:function:: lambdoma_scale_ratios(order: int = 8) -> list[sympy.Rational]
+
+   Extract the unique sorted octave-reduced ratios in :math:`(1, 2]` from a Lambdoma.
+
+   Collects all distinct *Tonwertstrahlen* ratios from an :math:`N \times N` Lambdoma,
+   reduces each into :math:`[1, 2)`, discards unison ``1/1``, and appends octave closure
+   ``2/1`` to form a canonical Scala-compatible just-intonation scale.
+
+   :param order: Lambdoma lattice order :math:`N \ge 2` (default ``8``).
+
+   :returns: Strictly ascending list of exact :class:`sympy.Rational` scale degrees ending at ``2/1``.
+
+
+.. py:function:: midi_note_and_pitch_bend(ratio: sympy.Rational | sympy.Integer | int, *, root_midi: int = 60, bend_range_semitones: int = 2) -> tuple[int, int]
+
+   Convert an exact rational ratio to nearest MIDI note and 14-bit pitch-bend word.
+
+   Floating-point ``math.log2`` is applied exclusively at this hardware serialization
+   boundary to compute the nearest 12-TET MIDI note ``0..127`` and signed pitch-bend offset
+   centered at ``8192`` (``0x2000``) over ``+/- bend_range_semitones``.
+
+   :param ratio: Positive exact rational pitch ratio relative to ``root_midi``.
+   :param root_midi: Reference MIDI note number for ``1/1`` (default ``60`` = middle C).
+   :param bend_range_semitones: Pitch-bend wheel half-range in semitones (default ``2``).
+
+   :returns: Tuple ``(midi_note, pitch_bend_14bit)`` with ``0 <= midi_note <= 127`` and
+             ``0 <= pitch_bend_14bit <= 16383``.
+
+
+.. py:class:: CatalogEntrySpec
+
+   Metadata descriptor for an atomic mathematical catalog entry.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: chapter
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+      :value: 'Q(phi)'
+
+
+
+   .. py:attribute:: status
+      :type:  str
+      :value: 'planned'
+
+
+
+.. py:function:: assert_no_floats(expr: object) -> None
+
+   Raise ``TypeError`` if ``expr`` is a Python ``float`` or contains ``sympy.Float`` atoms.
+
+   :param expr: Python object or SymPy symbolic expression to inspect.
+
+   :raises TypeError: If any floating-point approximation is present.
+
+
+.. py:function:: load_catalog_manifest(manifest_path: pathlib.Path | None = None) -> list[CatalogEntrySpec]
+
+   Load atomic catalog entries from ``resources/catalog_manifest.json``.
+
+   :param manifest_path: Optional override path to a catalog manifest JSON file.
+
+   :returns: Ordered list of :class:`CatalogEntrySpec` records.
+
+
+.. py:class:: DurMollDualityProof
+
+   Exact algebraic verification of overtone *Dur* vs undertone *Moll* polarity.
+
+
+   .. py:attribute:: major_integers
+      :type:  tuple[sympy.Integer, sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: major_ratios
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: major_steps
+      :type:  tuple[sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: reciprocal_raw
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: minor_integers_descending
+      :type:  tuple[sympy.Integer, sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: minor_integers_ascending
+      :type:  tuple[sympy.Integer, sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: minor_ratios
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: minor_steps
+      :type:  tuple[sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: involution_of_major
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: involution_octave_normalized
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: involution_is_self_inverse
+      :type:  bool
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: HarmonicMeansResult
+
+   Pythagorean arithmetic, geometric-squared, and harmonic means between exact endpoints.
+
+
+   .. py:attribute:: a
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: b
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: arithmetic_mean
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: harmonic_mean
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: geometric_mean_squared
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: product_identity_holds
+      :type:  bool
+
+
+   .. py:attribute:: cross_ratio_value
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: is_harmonic_range
+      :type:  bool
+
+
+.. py:class:: MonochordTransversalResult
+
+   Exact projective invariance of cross-ratio across a Lambdoma ray pencil transversal.
+
+
+   .. py:attribute:: ray_ratios
+      :type:  tuple[sympy.Rational, sympy.Rational, sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: transversal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: intersection_points
+      :type:  tuple[sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point]
+
+
+   .. py:attribute:: cross_ratio_value
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: is_harmonic
+      :type:  bool
+
+
+.. py:function:: clear_reciprocal_ratios(values: tuple[int | sympy.Integer | sympy.Rational, ...]) -> tuple[sympy.Integer, ...]
+
+   Clear denominators of :math:`1/v_1 : 1/v_2 : \dots : 1/v_k` to primitive integers.
+
+   :param values: Tuple of positive exact integers or rationals.
+
+   :returns: Primitive positive :class:`sympy.Integer` tuple proportional to ``(1/v_i)``.
+
+
+.. py:function:: compute_harmonic_means(a: sympy.Rational | int = 1, b: sympy.Rational | int = 2) -> HarmonicMeansResult
+
+   Compute exact arithmetic, geometric-squared, and harmonic means of ``a`` and ``b``.
+
+   For the canonical octave :math:`a = 1, b = 2` (or Nicomachus's *perfect proportion*
+   :math:`6 : 8 :: 9 : 12`), verifies :math:`M_A \cdot M_H = a b` and proves that the
+   monochord quadruple :math:`(a, b; M_H, 0)` has exact projective cross-ratio :math:`-1`.
+
+   :param a: First positive exact endpoint (default ``1``).
+   :param b: Second positive exact endpoint (default ``2``).
+
+   :returns: Exact :class:`HarmonicMeansResult`.
+
+
+.. py:function:: diamond_mirror_involution(x: sympy.Integer | int, y: sympy.Integer | int) -> tuple[sympy.Integer, sympy.Integer]
+
+   Reflect diamond Lambdoma coordinates :math:`(x, y) \mapsto (-x, y)` across :math:`p = q`.
+
+   Since :math:`x = p - q` and :math:`y = p + q`, swapping :math:`(p, q) \leftrightarrow (q, p)`
+   acts on the diamond embedding as exact horizontal reflection :math:`(-x, y)`.
+
+   :param x: Exact integer horizontal coordinate :math:`p - q`.
+   :param y: Exact integer vertical depth :math:`p + q`.
+
+   :returns: Reflected exact coordinate pair ``(-sp.Integer(x), sp.Integer(y))``.
+
+
+.. py:function:: monochord_harmonic_conjugate(a: sympy.Rational | int, b: sympy.Rational | int, c: sympy.Rational | int) -> sympy.Rational
+
+   Compute the unique fourth harmonic conjugate :math:`d` with :math:`(a, b; c, d) = -1`.
+
+   Solves the exact Möbius equation :math:`\frac{(c - a)(d - b)}{(c - b)(d - a)} = -1`,
+   giving :math:`d = \frac{2ab - c(a + b)}{a + b - 2c}`.
+
+   :param a: First base coordinate on the monochord line.
+   :param b: Second base coordinate on the monochord line.
+   :param c: Third collinear point (must not equal the midpoint :math:`(a + b) / 2`).
+
+   :returns: Exact fourth harmonic conjugate :class:`sympy.Rational`.
+
+   :raises ValueError: If ``c == (a + b) / 2`` (whose harmonic conjugate lies at infinity).
+
+
+.. py:function:: prove_dur_moll_duality() -> DurMollDualityProof
+
+   Prove symbolically the projective duality of the *Dur* (Major) and *Moll* (Minor) triads.
+
+   Verifies that:
+
+   1. The overtone major triad :math:`4 : 5 : 6` normalizes to :math:`(1, 5/4, 3/2)` with
+      interval steps :math:`(5/4, 6/5)`.
+   2. Applying :math:`\iota(r) = 1/r` yields :math:`1/4 : 1/5 : 1/6 = 15 : 12 : 10`, whose
+      ascending ordering :math:`10 : 12 : 15` normalizes to :math:`(1, 6/5, 3/2)` with
+      reversed interval steps :math:`(6/5, 5/4)`.
+   3. Transposing the octave-normalized mirror :math:`(1, 8/5, 4/3)` by the fourth factor
+      :math:`3/4` reproduces :math:`(1, 6/5, 3/2)` identically.
+
+   :returns: Verified :class:`DurMollDualityProof` dataclass.
+
+
+.. py:function:: reciprocal_involution(ratio: sympy.Rational | sympy.Integer | int) -> sympy.Rational
+
+   Apply the exact projective reciprocal involution :math:`\iota(p / q) = q / p`.
+
+   :param ratio: Positive exact integer or :class:`sympy.Rational`.
+
+   :returns: Exact reciprocal :class:`sympy.Rational`.
+
+   :raises TypeError: If ``ratio`` contains any floating-point value.
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: verify_transversal_invariance(ray_ratios: tuple[sympy.Rational | int, sympy.Rational | int, sympy.Rational | int, sympy.Rational | int] = (sp.Rational(1, 1), sp.Rational(2, 1), sp.Rational(4, 3), sp.Rational(0, 1)), transversal_sum: sympy.Rational | int = 12) -> MonochordTransversalResult
+
+   Intersect four Lambdoma rays from :math:`(0, 0)` with diamond transversal :math:`p + q = S`.
+
+   Demonstrates Staudt's projective invariance: a ray of ratio :math:`r = p / q` has diamond
+   coordinates :math:`(x, y) = (p - q, p + q)`, so intersecting it with the horizontal
+   monochord transversal :math:`y = S` yields the exact point
+   :math:`P(r) = \left(S \frac{r - 1}{r + 1},\; S\right)`. Because
+   :math:`r \mapsto \frac{r - 1}{r + 1}` is a Möbius transformation, it preserves the
+   exact cross-ratio :math:`(r_1, r_2; r_3, r_4)` for every :math:`S > 0`.
+
+   :param ray_ratios: Four distinct non-negative rational ray values :math:`(r_1, r_2, r_3, r_4)`.
+   :param transversal_sum: Positive diamond depth :math:`S = p + q` (default ``12``).
+
+   :returns: Exact :class:`MonochordTransversalResult`.
+
+
+.. py:class:: ComplicationTerm
+
+   Single projective crystal-zone node in Goldschmidt's complication series :math:`N_g`.
+
+
+   .. py:attribute:: p
+      :type:  int
+
+
+   .. py:attribute:: q
+      :type:  int
+
+
+   .. py:attribute:: value
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: generation
+      :type:  int
+
+
+   .. py:attribute:: spread_from_basal
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: spread_from_prism
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: musical_ratio
+      :type:  sympy.Rational | None
+
+
+.. py:class:: EktypikVerification
+
+   Exact verification summary for Goldschmidt's complication series :math:`N_g`.
+
+
+   .. py:attribute:: generation
+      :type:  int
+
+
+   .. py:attribute:: terms
+      :type:  tuple[ComplicationTerm, ...]
+
+
+   .. py:attribute:: cardinality
+      :type:  int
+
+
+   .. py:attribute:: unimodular_neighbors
+      :type:  bool
+
+
+   .. py:attribute:: reciprocal_symmetric
+      :type:  bool
+
+
+   .. py:attribute:: adjacent_spreads
+      :type:  tuple[sympy.Rational, ...]
+
+
+.. py:function:: complication_series(generation: int = 3) -> list[ComplicationTerm]
+
+   Generate Goldschmidt's exact normal complication series :math:`N_g`.
+
+   Starts from :math:`N_0 = [(0, 1), (1, 0)] = [0, \infty]` and repeatedly inserts
+   exact Stern–Brocot mediants between every adjacent pair ``generation`` times:
+
+   - :math:`N_0 = [0, \infty]`
+   - :math:`N_1 = [0, 1, \infty]`
+   - :math:`N_2 = [0, 1/2, 1, 2, \infty]`
+   - :math:`N_3 = [0, 1/3, 1/2, 2/3, 1, 3/2, 2, 3, \infty]`
+
+   :param generation: Non-negative complication order :math:`g \ge 0` (default ``3``).
+
+   :returns: Ordered list of :class:`ComplicationTerm` entries from ``0`` to ``oo``.
+
+   :raises ValueError: If ``generation < 0``.
+
+
+.. py:function:: crystal_face_spread(face_1: tuple[int | sympy.Integer, int | sympy.Integer], face_2: tuple[int | sympy.Integer, int | sympy.Integer]) -> sympy.Rational
+
+   Compute the exact Rational Trigonometry spread between two 2D crystal-zone face normals.
+
+   Evaluates
+   :math:`s\bigl((h_1, k_1), (h_2, k_2)\bigr) =
+   \frac{(h_1 k_2 - h_2 k_1)^2}{(h_1^2 + k_1^2)(h_2^2 + k_2^2)}`
+   entirely in exact rational arithmetic with zero transcendental functions.
+
+   :param face_1: First non-zero integer Miller/zone index pair ``(h1, k1)``.
+   :param face_2: Second non-zero integer Miller/zone index pair ``(h2, k2)``.
+
+   :returns: Exact :class:`sympy.Rational` spread in :math:`[0, 1]`.
+
+   :raises ValueError: If either face vector is the zero vector ``(0, 0)``.
+
+
+.. py:function:: mediant_pair(pair_a: tuple[int, int], pair_b: tuple[int, int]) -> tuple[int, int]
+
+   Compute the exact Farey / Stern–Brocot mediant :math:`(p_1 + p_2, q_1 + q_2)`.
+
+   :param pair_a: Homogeneous pair ``(p1, q1)`` with ``p1, q1 >= 0``.
+   :param pair_b: Homogeneous pair ``(p2, q2)`` with ``p2, q2 >= 0``.
+
+   :returns: Exact mediant pair ``(p1 + p2, q1 + q2)``.
+
+
+.. py:function:: verify_complication_series(generation: int = 3) -> EktypikVerification
+
+   Verify exact unimodularity, reciprocal symmetry, and interfacial spreads for :math:`N_g`.
+
+   :param generation: Complication generation :math:`g \ge 0` (default ``3``).
+
+   :returns: Exact :class:`EktypikVerification` report.
+
+
+.. py:function:: generate_all_figures(repo_root: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Generate and write all four calibrated ``.euclid-graphic`` catalog SVGs.
+
+   Does not touch ``docsrc/_static/medallion.svg``.
+
+   :param repo_root: Repository root directory (defaults to the parent of ``src/``).
+
+   :returns: List of written SVG file paths.
+
+
+.. py:function:: render_dur_moll_duality_svg() -> str
+
+   Render the *Dur*/*Moll* projective involution and monochord harmonic conjugate figure.
+
+   Left panel maps the exact reciprocal involution :math:`\iota(p/q) = q/p` exchanging the
+   overtone Major (*Dur*) triad :math:`4:5:6` (:math:`1, 5/4, 3/2`) and undertone Minor
+   (*Moll*) triad :math:`15:12:10` (:math:`1, 6/5, 3/2`) across unison :math:`1/1`.
+   Right panel displays the monochord transversal :math:`p + q = 12` cutting the four
+   harmonic rays :math:`(1, 2; 4/3, 0)` with exact Staudt cross-ratio :math:`-1`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_ektypik_complication_svg(generation: int = 3) -> str
+
+   Render Goldschmidt's Law of Complication (:math:`N_0 \to N_3`) & crystal face spreads.
+
+   Left panel plots the Farey / Stern–Brocot mediant cascade
+   :math:`N_0 = \{0, \infty\} \to N_1 = \{0, 1, \infty\} \to
+   N_2 = \{0, 1/2, 1, 2, \infty\} \to N_3 = \{0, 1/3, 1/2, 2/3, 1, 3/2, 2, 3, \infty\}`
+   mapped via :math:`u(p, q) = \frac{p}{p + q} \in [0, 1]` with unimodular mediant arcs.
+   Right panel plots the 2D crystal-zone normal fan on the unit quadrant showing exact
+   Rational Trigonometry spreads :math:`s = p^2 / (p^2 + q^2)`.
+
+   :param generation: Complication order :math:`g` (default ``3``).
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_lambdoma_diamond_svg(order: int = 8) -> str
+
+   Render the :math:`8 \times 8` Diamond Lambdoma with projective *Tonwertstrahlen* rays.
+
+   Plots every node :math:`(p, q)` at its exact diamond coordinate :math:`(p - q, p + q)`
+   anchored at origin :math:`(0, 0)`, draws the projective pencil of constant-ratio rays
+   from :math:`(0, 0)`, highlights the *Dur* (:math:`p > q`) and *Moll* (:math:`p < q`)
+   wings, and color-codes nodes by exact prime limit (2-, 3-, 5-, and 7-limit).
+
+   :param order: Lattice order :math:`N` (default ``8``).
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_teilungskanon_svg(max_n: int = 6) -> str
+
+   Render Villard de Honnecourt's straightedge *Teilungskanon* via ``geometor.explorer.render``.
+
+   Builds the zero-circle :class:`geometor.model.Model` via
+   :func:`~geometor.kayser.teilungskanon.build_teilungskanon_model` and delegates rendering
+   directly to :func:`geometor.explorer.render.render_model_svg` in Cartesian math space
+   (``data-coord-space="math"``) framed cleanly over the unit harmonic square.
+
+   :param max_n: Maximum reciprocal denominator :math:`n` (default ``6``).
+
+   :returns: Canonical Explorer 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:class:: LambdomaNode
+
+   Exact symbolic node :math:`(p, q)` in the Pythagorean Lambdoma lattice.
+
+
+   .. py:attribute:: p
+      :type:  int
+
+
+   .. py:attribute:: q
+      :type:  int
+
+
+   .. py:attribute:: ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: reduced_pair
+      :type:  tuple[int, int]
+
+
+   .. py:attribute:: ray_scale
+      :type:  int
+
+
+   .. py:attribute:: diamond_coords
+      :type:  tuple[sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: octave_reduced
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: octave_shift
+      :type:  int
+
+
+   .. py:attribute:: prime_limit
+      :type:  int
+
+
+   .. py:attribute:: prime_exponents
+      :type:  tuple[tuple[int, int], ...]
+
+
+   .. py:attribute:: limit_class
+      :type:  str
+
+
+.. py:function:: classify_prime_limit(limit: int) -> str
+
+   Classify an integer prime limit into its canonical harmonic tuning family.
+
+   :param limit: Prime limit integer (``1``, ``2``, ``3``, ``5``, ``7``, ...).
+
+   :returns: Human-readable harmonic limit label.
+
+
+.. py:function:: lambdoma_diamond_coords(p: int, q: int) -> tuple[sympy.Integer, sympy.Integer]
+
+   Compute the exact diamond embedding :math:`(p - q, p + q)` of lattice node ``(p, q)``.
+
+   Matches GEOMETOR Portrait Study 44: the anchor origin sits at :math:`(0, 0)`,
+   the unison spine :math:`p = q` runs down :math:`x = 0`, overtones (:math:`p > q`)
+   occupy the positive right wing, and undertones (:math:`p < q`) occupy the left wing.
+
+   :param p: Positive overtone numerator (:math:`p \ge 1`).
+   :param q: Positive undertone denominator (:math:`q \ge 1`).
+
+   :returns: Exact tuple ``(sp.Integer(p - q), sp.Integer(p + q))``.
+
+   :raises ValueError: If ``p < 1`` or ``q < 1``.
+
+
+.. py:function:: lambdoma_lattice(order: int = 8) -> list[list[LambdomaNode]]
+
+   Construct the exact :math:`N \times N` Lambdoma lattice for :math:`1 \le p, q \le N`.
+
+   Rows are indexed by undertone denominator ``q`` (``1..order``) and columns by
+   overtone numerator ``p`` (``1..order``), so ``grid[q - 1][p - 1].ratio == p / q``.
+
+   :param order: Lattice order :math:`N \ge 1` (default ``8``).
+
+   :returns: Nested list ``grid[q - 1][p - 1]`` of :class:`LambdomaNode` instances.
+
+
+.. py:function:: lambdoma_node(p: int, q: int) -> LambdomaNode
+
+   Construct a verified exact :class:`LambdomaNode` at integer indices ``(p, q)``.
+
+   :param p: Positive overtone numerator index (:math:`p \ge 1`).
+   :param q: Positive undertone denominator index (:math:`q \ge 1`).
+
+   :returns: Fully populated :class:`LambdomaNode` with exact symbolic invariants.
+
+
+.. py:function:: lambdoma_ratio_count(order: int) -> int
+
+   Compute the exact number of distinct projective rays in an :math:`N \times N` Lambdoma.
+
+   Proves the exact Euler-totient identity
+   :math:`|\mathbb{P}^1_N| = 1 + 2 \sum_{k=2}^{N} \varphi(k)`.
+
+   :param order: Positive lattice order :math:`N \ge 1`.
+
+   :returns: Exact integer count of distinct *Tonwertstrahlen* rays.
+
+
+.. py:function:: octave_reduce(ratio: sympy.Rational | sympy.Integer | int) -> tuple[sympy.Rational, int]
+
+   Reduce a positive rational ratio into the fundamental octave :math:`[1, 2)`.
+
+   :param ratio: Exact positive integer or :class:`sympy.Rational`.
+
+   :returns: Tuple ``(reduced, octave_shift)`` such that ``reduced`` lies in :math:`[1, 2)`
+             and ``ratio == sp.Rational(2) ** octave_shift * reduced``.
+
+   :raises TypeError: If ``ratio`` is a float or non-rational object.
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: prime_factorization_exponents(ratio: sympy.Rational | sympy.Integer | int) -> dict[int, int]
+
+   Compute exact prime factorization exponents for a positive rational ratio.
+
+   :param ratio: Exact positive integer or :class:`sympy.Rational`.
+
+   :returns: Sorted dictionary mapping each prime factor ``p`` to its signed integer exponent
+             (positive for numerator factors, negative for denominator factors).
+
+
+.. py:function:: prime_limit(ratio: sympy.Rational | sympy.Integer | int) -> int
+
+   Return the exact prime limit (largest prime factor) of a positive rational ratio.
+
+   :param ratio: Exact positive integer or :class:`sympy.Rational`.
+
+   :returns: Largest prime dividing the reduced numerator or denominator, or ``1`` for ``1/1``.
+
+
+.. py:function:: tonwertstrahlen(order: int = 8) -> dict[sympy.Rational, list[LambdomaNode]]
+
+   Partition the :math:`N \times N` Lambdoma into projective *Tonwertstrahlen* rays.
+
+   Each key is a distinct ratio :math:`a / b \in \mathbb{P}^1(\mathbb{Q}^+)` (ordered
+   strictly ascending), mapping to all lattice nodes :math:`(k a, k b)` with
+   :math:`1 \le k a, k b \le N`, sorted by ray depth :math:`k`.
+
+   :param order: Lattice order :math:`N \ge 1` (default ``8``).
+
+   :returns: Ordered dictionary mapping each reduced :class:`sympy.Rational` ray value to
+             its collinear :class:`LambdomaNode` sequence from the anchor :math:`(0, 0)`.
+
+
+.. py:function:: verify_ray_collinearity(nodes: collections.abc.Sequence[LambdomaNode]) -> bool
+
+   Verify symbolically that all ``nodes`` lie on one projective ray from :math:`(0, 0)`.
+
+   Checks both Cartesian :math:`(p, q)` collinearity and diamond :math:`(p - q, p + q)`
+   collinearity with the origin :math:`(0, 0)` via exact zero cross-products.
+
+   :param nodes: Non-empty sequence of :class:`LambdomaNode` instances.
+
+   :returns: ``True`` if and only if every node lies on the exact same ray through ``(0, 0)``.
+
+
+.. py:class:: HarmonicProportion
+
+   Single exact rational architectural proportion mapped to a Lambdoma interval.
+
+
+   .. py:attribute:: element
+      :type:  str
+
+
+   .. py:attribute:: raw_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: reciprocal_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: octave_reduced
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: prime_limit
+      :type:  int
+
+
+   .. py:attribute:: limit_class
+      :type:  str
+
+
+   .. py:attribute:: interval_name
+      :type:  str
+
+
+.. py:class:: PaestumTempleSpec
+
+   Exact symbolic proportional specification for one Doric temple at Paestum.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: traditional_name
+      :type:  str
+
+
+   .. py:attribute:: date_label
+      :type:  str
+
+
+   .. py:attribute:: front_columns
+      :type:  int
+
+
+   .. py:attribute:: flank_columns
+      :type:  int
+
+
+   .. py:attribute:: column_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: flank_to_front_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: bay_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: proportions
+      :type:  tuple[HarmonicProportion, ...]
+
+
+.. py:function:: get_paestum_temples() -> list[PaestumTempleSpec]
+
+   Return the exact rational specifications of the three Doric temples at Paestum.
+
+   :returns: Ordered list ``[Hera I (Basilica), Athena (Ceres), Hera II (Poseidon)]``.
+
+
+.. py:function:: temple_harmonic_intervals(temple: PaestumTempleSpec) -> list[sympy.Rational]
+
+   Extract the sorted unique octave-reduced harmonic intervals of a Paestum temple.
+
+   :param temple: A :class:`PaestumTempleSpec` record.
+
+   :returns: Sorted list of unique exact :class:`sympy.Rational` ratios in :math:`[1, 2)`.
+
+
+.. py:function:: verify_paestum_ratios() -> bool
+
+   Verify exact reduced column, bay, and harmonic proportion invariants for all three temples.
+
+   Checks:
+   - Hera I: ``9:18 == 1/2``, bays ``8/17``
+   - Athena: ``6:13 == 6/13``, bays ``5/12`` (octave-reduced ``6/5`` minor third!)
+   - Hera II: ``6:14 == 3/7``, bays ``5/13`` (flank/front ``7/3 -> 7/6`` septimal third!)
+
+   :returns: ``True`` iff every symbolic identity verifies without floating-point atoms.
+
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: PHI_INV_SQ
+   :type:  sympy.Expr
+
+.. py:data:: PHI_SQ
+   :type:  sympy.Expr
+
+.. py:class:: FibonacciLambdomaPoint
+
+   Exact Fibonacci phyllotaxis lattice node :math:`(F_n, F_{n+2})` in the Lambdoma.
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: p
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: q
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: dual_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: diamond_coords
+      :type:  tuple[sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: lucas_depth
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: cassini_value
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: divergence_error
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: octave_reduced
+      :type:  sympy.Rational
+
+
+.. py:class:: FloralSymmetryRecord
+
+   Exact harmonic and Rational Trigonometry record for a botanical floral symmetry class.
+
+
+   .. py:attribute:: fold
+      :type:  int
+
+
+   .. py:attribute:: botanical_group
+      :type:  str
+
+
+   .. py:attribute:: harmonic_ratios
+      :type:  tuple[sympy.Rational, ...]
+
+
+   .. py:attribute:: central_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: half_angle_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: algebraic_field
+      :type:  str
+
+
+.. py:function:: fibonacci_lambdoma_chain(count: int = 8) -> list[FibonacciLambdomaPoint]
+
+   Generate the first ``count`` Fibonacci Lambdoma phyllotaxis nodes :math:`(F_n, F_{n+2})`.
+
+   Produces the canonical botanical divergence sequence
+   :math:`1/2, 1/3, 2/5, 3/8, 5/13, 8/21, 13/34, 21/55, \dots \to \phi^{-2}`.
+
+   :param count: Number of consecutive phyllotaxis convergents (default ``8``).
+
+   :returns: Ordered list of :class:`FibonacciLambdomaPoint` records for ``n = 1..count``.
+
+
+.. py:function:: fibonacci_lambdoma_point(n: int) -> FibonacciLambdomaPoint
+
+   Construct the exact Fibonacci Lambdoma node :math:`(F_n, F_{n+2})` at index ``n``.
+
+   Verifies both Cassini's identity :math:`F_{n+1}^2 - F_n F_{n+2} = (-1)^n` and the
+   diamond Lucas-depth identity :math:`(F_n - F_{n+2}, F_n + F_{n+2}) = (-F_{n+1}, L_{n+1})`.
+
+   :param n: Positive Fibonacci index :math:`n \ge 1`.
+
+   :returns: Verified :class:`FibonacciLambdomaPoint`.
+
+
+.. py:function:: floral_symmetry_catalog() -> list[FloralSymmetryRecord]
+
+   Return the exact 3-, 5-, and 6-fold floral harmonic symmetry catalog.
+
+   Links monocotyledon (3- and 6-fold) and pentamerous dicotyledon (5-fold) blossoms
+   to exact 3-limit/5-limit musical ratios and Rational Trigonometry spreads over
+   :math:`\mathbb{Q}` and :math:`\mathbb{Q}(\phi)`.
+
+   :returns: Ordered list of three :class:`FloralSymmetryRecord` entries.
+
+
+.. py:function:: verify_cassini_identity(n: int) -> tuple[sympy.Integer, bool]
+
+   Verify Cassini's exact identity :math:`F_{n+1}^2 - F_n F_{n+2} = (-1)^n`.
+
+   :param n: Positive integer index :math:`n \ge 1`.
+
+   :returns: Tuple ``(lhs_value, holds)`` where ``lhs_value == sp.Integer((-1) ** n)``.
+
+   :raises ValueError: If ``n < 1``.
+
+
+.. py:function:: verify_pentagonal_third_identity() -> tuple[sympy.Rational, bool]
+
+   Prove :math:`\operatorname{spread}(\pi/5) + \operatorname{spread}(2\pi/5) = 5/4`.
+
+   Demonstrates that the sum of the exact pentagonal half-angle spread
+   :math:`(3 - \phi)/4` and central spread :math:`(2 + \phi)/4` cancels :math:`\sqrt{5}`
+   identically to yield the exact 5-limit Ptolemaic major third :math:`5/4`.
+
+   :returns: Tuple ``(exact_sum, holds)`` where ``exact_sum == sp.Rational(5, 4)``.
+
+
+.. py:class:: TeilungskanonResult
+
+   Verified exact straightedge-only *Teilungskanon* construction bundle.
+
+
+   .. py:attribute:: model
+      :type:  geometor.model.Model
+
+
+   .. py:attribute:: max_n
+      :type:  int
+
+
+   .. py:attribute:: base_points
+      :type:  dict[int, sympy.geometry.Point]
+
+
+   .. py:attribute:: diagonal_points
+      :type:  dict[int, sympy.geometry.Point]
+
+
+   .. py:attribute:: top_points
+      :type:  dict[int, sympy.geometry.Point]
+
+
+   .. py:attribute:: harmonic_cross_ratios
+      :type:  dict[int, sympy.Expr]
+
+
+   .. py:attribute:: circle_count
+      :type:  int
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: build_teilungskanon_model(max_n: int = 6) -> TeilungskanonResult
+
+   Construct Villard's harmonic square up to :math:`1 / n` using straightedge only.
+
+   Uses ``Model(name="teilungskanon", auto_intersect=False)`` and explicit
+   :meth:`~geometor.model.Model.intersect` calls exclusively on lines. Never calls
+   ``construct_circle`` and never introduces floating-point coordinates.
+
+   :param max_n: Maximum harmonic denominator :math:`n \ge 2` (default ``6``).
+
+   :returns: Verified :class:`TeilungskanonResult` containing the exact ``Model`` and proofs.
+
+   :raises ValueError: If ``max_n < 2``.
+
+
+.. py:function:: verify_teilungskanon_invariants(max_n: int = 6) -> bool
+
+   Verify straightedge purity, exact reciprocal coordinates, and harmonic cross-ratios.
+
+   :param max_n: Maximum reciprocal denominator :math:`n \ge 2` to construct and verify.
+
+   :returns: ``True`` iff ``circle_count == 0`` and every exact algebraic check succeeds.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

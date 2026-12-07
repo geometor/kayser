@@ -1,0 +1,629 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "kayser",
+    "repo_name": "kayser",
+    "title": "Harmonik and The Lambdoma",
+    "base_url": "https://geometor.github.io/kayser",
+    "github_url": "https://github.com/geometor/kayser",
+    "emblem": "https://geometor.github.io/kayser/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/kayser/about/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "geometor/kayser is an eight-entry mathematical catalog and exact symbolic harmonics lab honoring Hans Kayser (1891–1964, DNB GND 118721372)—distinct from the Egyptologist Hans Kayser (1911–1989), literary theorist Wolfgang Kayser…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/kayser/bibliography.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Author: person-thimus (1868) · Publisher: M. DuMont-Schauberg, Köln · Status: 100% Globally Public Domain",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-thimus-1868",
+        "cite-thimus-1876",
+        "cite-goldschmidt-1901",
+        "cite-kayser-corpus",
+        "cite-lilienfeld-1970",
+        "cite-sla-kayser",
+        "cite-kepler-1619",
+        "cite-nicomachus-intro",
+        "cite-villard-1230"
+      ]
+    },
+    "catalog/01_lambdoma_lattice/index": {
+      "id": "catalog/01_lambdoma_lattice/index",
+      "docname": "catalog/01_lambdoma_lattice/index",
+      "type": "catalog_entry",
+      "title": "The Pythagorean Lambdoma Lattice and Projective Tonwertstrahlen",
+      "url": "https://geometor.github.io/kayser/catalog/01_lambdoma_lattice/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Every positive rational harmonic interval p / q \\in \\mathbb{Q}^+ occupies the lattice site (p, q) in the Pythagorean Lambdoma anchored at (0, 0). All scaled integer multiples (k a, k b) share a single projective ray (Tonwertstrahl)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image": "https://geometor.github.io/kayser/catalog/01_lambdoma_lattice/kayser_lambdoma_diamond.svg",
+      "image_alt": "The Pythagorean Lambdoma Lattice and Projective Tonwertstrahlen",
+      "labels": [
+        "kayser-01"
+      ]
+    },
+    "catalog/02_dur_moll_duality/index": {
+      "id": "catalog/02_dur_moll_duality/index",
+      "docname": "catalog/02_dur_moll_duality/index",
+      "type": "catalog_entry",
+      "title": "Projective Dur/Moll Reciprocal Duality and Harmonic Conjugates",
+      "url": "https://geometor.github.io/kayser/catalog/02_dur_moll_duality/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "The projective involution \\iota(p / q) = q / p acts on the Diamond Lambdoma as mirror reflection (x, y) \\mapsto (-x, y), exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with the reciprocal undertone Minor (Moll) triad…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image": "https://geometor.github.io/kayser/catalog/02_dur_moll_duality/kayser_dur_moll_duality.svg",
+      "image_alt": "Projective Dur/Moll Reciprocal Duality and Harmonic Conjugates",
+      "labels": [
+        "kayser-02"
+      ]
+    },
+    "catalog/03_teilungskanon/index": {
+      "id": "catalog/03_teilungskanon/index",
+      "docname": "catalog/03_teilungskanon/index",
+      "type": "catalog_entry",
+      "title": "Villard de Honnecourt’s Straightedge Teilungskanon",
+      "url": "https://geometor.github.io/kayser/catalog/03_teilungskanon/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "From the vertices of the octave double-square A(0,0), B(1,0), C(1,1), D(0,1) with extension E(2,0), F(2,1), pure straightedge line-line incidence—employing zero circles and zero metric measurements—constructs every exact harmonic…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image": "https://geometor.github.io/kayser/catalog/03_teilungskanon/kayser_teilungskanon.svg",
+      "image_alt": "Villard de Honnecourt’s Straightedge Teilungskanon",
+      "labels": [
+        "kayser-03"
+      ]
+    },
+    "catalog/04_goldschmidt_ektypik/index": {
+      "id": "catalog/04_goldschmidt_ektypik/index",
+      "docname": "catalog/04_goldschmidt_ektypik/index",
+      "type": "catalog_entry",
+      "title": "Goldschmidt’s Law of Complication (Ektypik) and Crystal Spreads",
+      "url": "https://geometor.github.io/kayser/catalog/04_goldschmidt_ektypik/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Repeated Farey / Stern–Brocot mediant insertion (p_1/q_1,\\; p_2/q_2) \\mapsto (p_1 + p_2)/(q_1 + q_2) generates Victor Goldschmidt’s normal crystallographic series N_0 = \\{0, \\infty\\} \\to N_1 = \\{0, 1, \\infty\\} \\to N_2 = \\{0, 1/2, 1, 2…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image": "https://geometor.github.io/kayser/catalog/04_goldschmidt_ektypik/kayser_ektypik_complication.svg",
+      "image_alt": "Goldschmidt’s Law of Complication (Ektypik) and Crystal Spreads",
+      "labels": [
+        "kayser-04"
+      ]
+    },
+    "catalog/05_harmonia_plantarum/index": {
+      "id": "catalog/05_harmonia_plantarum/index",
+      "docname": "catalog/05_harmonia_plantarum/index",
+      "type": "catalog_entry",
+      "title": "Harmonia Plantarum: Fibonacci Lambdoma Convergents and Floral Spreads",
+      "url": "https://geometor.github.io/kayser/catalog/05_harmonia_plantarum/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Embedding botanical phyllotaxis fractions F_n / F_{n+2} \\to \\phi^{-2} directly into the Diamond Lambdoma maps every Fibonacci node (F_n, F_{n+2}) identically to (-F_{n+1},\\; L_{n+1}), pairing horizontal Fibonacci displacement with exact…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Harmonia Plantarum: Fibonacci Lambdoma Convergents and Floral Spreads",
+      "labels": [
+        "kayser-05"
+      ]
+    },
+    "catalog/06_paestum_proportions/index": {
+      "id": "catalog/06_paestum_proportions/index",
+      "docname": "catalog/06_paestum_proportions/index",
+      "type": "catalog_entry",
+      "title": "The Doric Temples at Paestum: Exact Architectural Harmonic Ratios",
+      "url": "https://geometor.github.io/kayser/catalog/06_paestum_proportions/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "The three standing Doric peripteral temples at ancient Poseidonia (Paestum, Magna Graecia)—the Temple of Hera I (ca. 550 BCE), Temple of Athena (ca. 500 BCE), and Temple of Hera II (ca. 460 BCE)—encode distinct exact rational peristyle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "The Doric Temples at Paestum: Exact Architectural Harmonic Ratios",
+      "labels": [
+        "kayser-06"
+      ]
+    },
+    "catalog/07_just_intonation_studio/index": {
+      "id": "catalog/07_just_intonation_studio/index",
+      "docname": "catalog/07_just_intonation_studio/index",
+      "type": "catalog_entry",
+      "title": "Exact Just-Intonation Tuning Engine and Interactive Web Audio Lambdoma Studio",
+      "url": "https://geometor.github.io/kayser/catalog/07_just_intonation_studio/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Every pitch ratio in geometor.kayser.audio remains an exact positive sympy.Rational through scale construction and Scala .scl export, deferring floating-point evaluation strictly to final hardware serialization boundaries: 14-bit…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Exact Just-Intonation Tuning Engine and Interactive Web Audio Lambdoma Studio",
+      "labels": [
+        "kayser-07"
+      ]
+    },
+    "catalog/08_thimus_and_archival_lineage/index": {
+      "id": "catalog/08_thimus_and_archival_lineage/index",
+      "docname": "catalog/08_thimus_and_archival_lineage/index",
+      "type": "catalog_entry",
+      "title": "Albert von Thimus (1868/1876), Homonym Disambiguation & Archival Lineage",
+      "url": "https://geometor.github.io/kayser/catalog/08_thimus_and_archival_lineage/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Modern Harmonik rests on a verifiable philological and mathematical chain: from Nicomachus of Gerasa and Iamblichus, through Albert Freiherr von Thimus’s 100% globally public-domain Die harmonikale Symbolik des Alterthums (1868/1876, BSB…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Albert von Thimus (1868/1876), Homonym Disambiguation & Archival Lineage",
+      "labels": [
+        "kayser-08"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Harmonik and The Lambdoma",
+      "url": "https://geometor.github.io/kayser/catalog/",
+      "subtitle": "Hans Kayser (1891–1964, GND 118721372) — Exact Symbolic Harmonics & Lambdoma Lab",
+      "kicker": "GEOMETOR • kayser",
+      "hero_kicker": "Bern & Basel · 8 Entries · Exact SymPy Harmonik, Lambdoma & Web Audio Studio",
+      "description": "Exact symbolic catalog honoring harmonic theorist Hans Kayser (1891–1964, DNB GND 118721372), verifying the rational Lambdoma lattice, Dur/Moll reciprocal involution, zero-circle Villard de Honnecourt Teilungskanon, Goldschmidt Law of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image": "https://geometor.github.io/kayser/catalog/01_lambdoma_lattice/kayser_lambdoma_diamond.svg",
+      "image_alt": "Harmonik and The Lambdoma",
+      "media_style": "vector",
+      "featured": 1,
+      "facets": {
+        "author": "Hans Kayser (1891–1964)",
+        "year": "1946",
+        "year_sort": 1946,
+        "year_label": "1868–1964",
+        "year_display": "1868–1964",
+        "edition_year": "2026"
+      },
+      "labels": [
+        "kayser-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/kayser/changelog.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Complete the 100% copyright-clean eight-entry mathematical catalog and exact symbolic harmonics laboratory geometor.kayser honoring Hans Kayser (1891–1964, DNB GND 118721372) with explicit homonym disambiguation.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://geometor.github.io/kayser/connect.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/kayser/demos/demo.html",
+      "kicker": "GEOMETOR • kayser",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/kayser/demos/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/kayser/glossary.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "The exact projective reciprocal involution \\iota(p / q) = q / p exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with the undertone Minor (Moll) reciprocal triad 1/4 : 1/5 : 1/6 = 15 : 12 : 10 (1, 6/5, 3/2).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Hans Kayser",
+      "url": "https://geometor.github.io/kayser/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Hans Kayser (1891–1964, DNB GND 118721372) established twentieth-century Harmonik by uniting Albert von Thimus’s 1868 recovery of the Pythagorean Lambdoma with Victor Goldschmidt’s crystallographic Law of Complication, Villard de…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Hans Kayser Lambdoma Medallion (GEOMETOR Portrait Study 44)"
+    },
+    "log/26.341-000000/index": {
+      "id": "log/26.341-000000/index",
+      "docname": "log/26.341-000000/index",
+      "type": "log",
+      "title": "Complete kayser Exact Symbolic Harmonics Catalog Lab",
+      "url": "https://geometor.github.io/kayser/log/26.341-000000/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Built the 100% copyright-clean mathematical catalog and exact symbolic harmonics laboratory geometor.kayser honoring Hans Kayser (1891–1964, DNB GND 118721372) with explicit homonym disambiguation and verified public-domain precursors…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Complete kayser Exact Symbolic Harmonics Catalog Lab",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.341-000000",
+        "tags": [
+          "init",
+          "catalog",
+          "harmonics",
+          "lambdoma",
+          "straightedge"
+        ],
+        "categories": [
+          "initialization",
+          "catalog"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/kayser/log/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Chronological development and research log for geometor.kayser.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/kayser/__main__/index": {
+      "id": "modules/api/src/geometor/kayser/__main__/index",
+      "docname": "modules/api/src/geometor/kayser/__main__/index",
+      "type": "article",
+      "title": "src.geometor.kayser.__main__",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/__main__/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Package entry point for python -m geometor.kayser.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.__main__"
+    },
+    "modules/api/src/geometor/kayser/app/index": {
+      "id": "modules/api/src/geometor/kayser/app/index",
+      "docname": "modules/api/src/geometor/kayser/app/index",
+      "type": "article",
+      "title": "src.geometor.kayser.app",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/app/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Command-line interface for geometor.kayser.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.app"
+    },
+    "modules/api/src/geometor/kayser/audio/index": {
+      "id": "modules/api/src/geometor/kayser/audio/index",
+      "docname": "modules/api/src/geometor/kayser/audio/index",
+      "type": "article",
+      "title": "src.geometor.kayser.audio",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/audio/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Exact rational just-intonation tuning engine (Scala .scl, MIDI SMF0, 16-bit WAV).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.audio"
+    },
+    "modules/api/src/geometor/kayser/catalog/index": {
+      "id": "modules/api/src/geometor/kayser/catalog/index",
+      "docname": "modules/api/src/geometor/kayser/catalog/index",
+      "type": "article",
+      "title": "src.geometor.kayser.catalog",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/catalog/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.catalog"
+    },
+    "modules/api/src/geometor/kayser/duality/index": {
+      "id": "modules/api/src/geometor/kayser/duality/index",
+      "docname": "modules/api/src/geometor/kayser/duality/index",
+      "type": "article",
+      "title": "src.geometor.kayser.duality",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/duality/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Projective Dur/Moll reciprocal duality and harmonic conjugate cross-ratios.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.duality"
+    },
+    "modules/api/src/geometor/kayser/ektypik/index": {
+      "id": "modules/api/src/geometor/kayser/ektypik/index",
+      "docname": "modules/api/src/geometor/kayser/ektypik/index",
+      "type": "article",
+      "title": "src.geometor.kayser.ektypik",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/ektypik/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Goldschmidt’s Law of Complication (Ektypik), Farey mediants, and crystal spreads.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.ektypik"
+    },
+    "modules/api/src/geometor/kayser/figures/index": {
+      "id": "modules/api/src/geometor/kayser/figures/index",
+      "docname": "modules/api/src/geometor/kayser/figures/index",
+      "type": "article",
+      "title": "src.geometor.kayser.figures",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/figures/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Theme-adaptive 5-layer .euclid-graphic SVG figure generators for geometor.kayser.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.figures"
+    },
+    "modules/api/src/geometor/kayser/index": {
+      "id": "modules/api/src/geometor/kayser/index",
+      "docname": "modules/api/src/geometor/kayser/index",
+      "type": "article",
+      "title": "src.geometor.kayser",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Public package interface for geometor.kayser.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser"
+    },
+    "modules/api/src/geometor/kayser/lambdoma/index": {
+      "id": "modules/api/src/geometor/kayser/lambdoma/index",
+      "docname": "modules/api/src/geometor/kayser/lambdoma/index",
+      "type": "article",
+      "title": "src.geometor.kayser.lambdoma",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/lambdoma/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Exact symbolic Lambdoma rational lattice and projective Tonwertstrahlen rays.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.lambdoma"
+    },
+    "modules/api/src/geometor/kayser/paestum/index": {
+      "id": "modules/api/src/geometor/kayser/paestum/index",
+      "docname": "modules/api/src/geometor/kayser/paestum/index",
+      "type": "article",
+      "title": "src.geometor.kayser.paestum",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/paestum/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Exact rational Doric architectural proportions for the three temples at Paestum.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.paestum"
+    },
+    "modules/api/src/geometor/kayser/plantarum/index": {
+      "id": "modules/api/src/geometor/kayser/plantarum/index",
+      "docname": "modules/api/src/geometor/kayser/plantarum/index",
+      "type": "article",
+      "title": "src.geometor.kayser.plantarum",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/plantarum/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Botanical harmonics, Fibonacci Lambdoma convergents, and floral symmetries.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.plantarum"
+    },
+    "modules/api/src/geometor/kayser/teilungskanon/index": {
+      "id": "modules/api/src/geometor/kayser/teilungskanon/index",
+      "docname": "modules/api/src/geometor/kayser/teilungskanon/index",
+      "type": "article",
+      "title": "src.geometor.kayser.teilungskanon",
+      "url": "https://geometor.github.io/kayser/modules/api/src/geometor/kayser/teilungskanon/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Pure straightedge-only Teilungskanon (Villard de Honnecourt’s harmonic square).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "src.geometor.kayser.teilungskanon"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/kayser/modules/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Exact symbolic Python API for geometor.kayser (Python 3.13, zero floating-point approximations in all mathematical invariants):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "persons": {
+      "id": "persons",
+      "docname": "persons",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/kayser/persons.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Dates: 1 April 1891 (Buchau) – 15 April 1964 (Bolligen near Bern) · Authority Record: DNB GND 118721372 · Role: German-Swiss Harmonic Theorist, Composer & Founder of Modern Harmonik",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons",
+        "person-kayser",
+        "person-thimus",
+        "person-goldschmidt",
+        "person-villard",
+        "person-nicomachus",
+        "person-kepler",
+        "person-staudt",
+        "person-klein",
+        "person-schwabe",
+        "person-haase",
+        "person-haeckel",
+        "person-thompson"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/kayser/sources/",
+      "kicker": "GEOMETOR • kayser",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/sla-kayser-bern": {
+      "id": "sources/sla-kayser-bern",
+      "docname": "sources/sla-kayser-bern",
+      "type": "source_record",
+      "title": "Nachlass Hans Kayser (SLA-Kayser, Bern) & DNB GND 118721372",
+      "url": "https://geometor.github.io/kayser/sources/sla-kayser-bern.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Authoritative archival pointer to Hans Kayser’s estate (SLA-Kayser, Swiss Literary Archives, Bern), DNB authority record GND 118721372, mdw Vienna, and Harmonik Zentrum Deutschland, documenting copyright terms through 2034–2065 and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Nachlass Hans Kayser (SLA-Kayser, Bern) & DNB GND 118721372",
+      "facets": {
+        "author": "Hans Kayser (1891–1964, DNB GND 118721372)",
+        "year": "1964",
+        "year_sort": 1964,
+        "year_display": "1964",
+        "era": "Swiss Literary Archives (Bern) & DNB Authority Registry",
+        "site_url": "https://d-nb.info/gnd/118721372",
+        "languages": [
+          "German"
+        ]
+      },
+      "bib": {
+        "citation_key": "sla_kayser"
+      },
+      "labels": [
+        "source-sla-kayser-bern"
+      ]
+    },
+    "sources/thimus-1868-bsb": {
+      "id": "sources/thimus-1868-bsb",
+      "docname": "sources/thimus-1868-bsb",
+      "type": "source_record",
+      "title": "Die harmonikale Symbolik des Alterthums (Thimus, 1868 / 1876 — BSB MDZ)",
+      "url": "https://geometor.github.io/kayser/sources/thimus-1868-bsb.html",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Digitized public-domain witness of Albert von Thimus’s Die harmonikale Symbolik des Alterthums (Vol. I 1868 bsb10527783; Vol. II 1876 bsb11761512) at the Bavarian State Library (BSB MDZ), primary precursor to Hans Kayser’s Harmonik.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Die harmonikale Symbolik des Alterthums (Thimus, 1868 / 1876 — BSB MDZ)",
+      "facets": {
+        "author": "Albert Freiherr von Thimus",
+        "year": "1868",
+        "year_sort": 1868,
+        "year_display": "1868",
+        "era": "19th-Century Public-Domain Precursor (BSB Munich MDZ)",
+        "site_url": "https://www.digitale-sammlungen.de/en/view/bsb10527783",
+        "languages": [
+          "German"
+        ]
+      },
+      "bib": {
+        "citation_key": "thimus_1868"
+      },
+      "labels": [
+        "source-thimus-1868-bsb"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/kayser/todos/",
+      "kicker": "GEOMETOR • kayser",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://geometor.github.io/kayser/usage/",
+      "kicker": "GEOMETOR • kayser",
+      "description": "Run the kayser CLI, regenerate calibrated .euclid-graphic SVGs, export exact Scala .scl tuning tables, or verify all exact symbolic theorems locally on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kayser/_static/medallion.svg",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-thimus-1868": "bibliography",
+    "cite-thimus-1876": "bibliography",
+    "cite-goldschmidt-1901": "bibliography",
+    "cite-kayser-corpus": "bibliography",
+    "cite-lilienfeld-1970": "bibliography",
+    "cite-sla-kayser": "bibliography",
+    "cite-kepler-1619": "bibliography",
+    "cite-nicomachus-intro": "bibliography",
+    "cite-villard-1230": "bibliography",
+    "kayser-01": "catalog/01_lambdoma_lattice/index",
+    "kayser-02": "catalog/02_dur_moll_duality/index",
+    "kayser-03": "catalog/03_teilungskanon/index",
+    "kayser-04": "catalog/04_goldschmidt_ektypik/index",
+    "kayser-05": "catalog/05_harmonia_plantarum/index",
+    "kayser-06": "catalog/06_paestum_proportions/index",
+    "kayser-07": "catalog/07_just_intonation_studio/index",
+    "kayser-08": "catalog/08_thimus_and_archival_lineage/index",
+    "kayser-catalog": "catalog/index",
+    "persons": "persons",
+    "person-kayser": "persons",
+    "person-thimus": "persons",
+    "person-goldschmidt": "persons",
+    "person-villard": "persons",
+    "person-nicomachus": "persons",
+    "person-kepler": "persons",
+    "person-staudt": "persons",
+    "person-klein": "persons",
+    "person-schwabe": "persons",
+    "person-haase": "persons",
+    "person-haeckel": "persons",
+    "person-thompson": "persons",
+    "sources": "sources/index",
+    "source-sla-kayser-bern": "sources/sla-kayser-bern",
+    "source-thimus-1868-bsb": "sources/thimus-1868-bsb"
+  }
+}

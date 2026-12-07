@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 412" width="880" height="412" class="geometor-svg euclid-graphic kayser-diagram" data-graphic-id="kayser-ektypik-complication">
+  <style>
+    .kayser-diagram {
+      --geom-canvas-bg: transparent;
+      --geom-fg: #e2e8f0;
+      --geom-muted: #94a3b8;
+      --geom-grid: rgba(148, 163, 184, 0.22);
+      --geom-axis: #94a3b8;
+      --geom-accent: #e8b85a;
+      --geom-accent-bg: rgba(232, 184, 90, 0.16);
+      --geom-assert: #5ec27e;
+      --geom-assert-bg: rgba(94, 194, 126, 0.14);
+      --geom-coincide: #38bdf8;
+      --geom-coincide-bg: rgba(56, 189, 248, 0.14);
+      --geom-rose: #fb7185;
+      --geom-rose-bg: rgba(251, 113, 133, 0.14);
+      --geom-panel-stroke: rgba(148, 163, 184, 0.28);
+      --geom-point-stroke: #0f172a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', system-ui, sans-serif;
+      --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family: var(--geom-font-sans);
+    }
+    @media (prefers-color-scheme: light) {
+      .kayser-diagram {
+        --geom-fg: #18181b;
+        --geom-muted: #52525b;
+        --geom-grid: rgba(82, 82, 91, 0.18);
+        --geom-axis: #52525b;
+        --geom-accent: #b07f10;
+        --geom-accent-bg: rgba(176, 127, 16, 0.14);
+        --geom-assert: #15803d;
+        --geom-assert-bg: rgba(21, 128, 61, 0.12);
+        --geom-coincide: #0284c7;
+        --geom-coincide-bg: rgba(2, 132, 199, 0.12);
+        --geom-rose: #be123c;
+        --geom-rose-bg: rgba(190, 18, 60, 0.12);
+        --geom-panel-stroke: rgba(82, 82, 91, 0.24);
+        --geom-point-stroke: #ffffff;
+      }
+    }
+    body.light-mode .kayser-diagram,
+    [data-theme="light"] .kayser-diagram,
+    [data-geom-theme="light"] .kayser-diagram {
+      --geom-fg: #18181b;
+      --geom-muted: #52525b;
+      --geom-grid: rgba(82, 82, 91, 0.18);
+      --geom-axis: #52525b;
+      --geom-accent: #b07f10;
+      --geom-accent-bg: rgba(176, 127, 16, 0.14);
+      --geom-assert: #15803d;
+      --geom-assert-bg: rgba(21, 128, 61, 0.12);
+      --geom-coincide: #0284c7;
+      --geom-coincide-bg: rgba(2, 132, 199, 0.12);
+      --geom-rose: #be123c;
+      --geom-rose-bg: rgba(190, 18, 60, 0.12);
+      --geom-panel-stroke: rgba(82, 82, 91, 0.24);
+      --geom-point-stroke: #ffffff;
+    }
+    .kayser-diagram .title {
+      fill: var(--geom-fg);
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .subtitle {
+      fill: var(--geom-muted);
+      font-size: 11px;
+    }
+    .kayser-diagram .tick-label {
+      fill: var(--geom-muted);
+      font-family: var(--geom-font-mono);
+      font-size: 10px;
+    }
+    .kayser-diagram .node-label {
+      fill: var(--geom-fg);
+      font-family: var(--geom-font-mono);
+      font-size: 9.5px;
+      font-weight: 600;
+    }
+    .kayser-diagram .note-label {
+      fill: var(--geom-fg);
+      font-family: var(--geom-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .kayser-diagram .gold-label {
+      fill: var(--geom-accent);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .green-label {
+      fill: var(--geom-assert);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .cyan-label {
+      fill: var(--geom-coincide);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .rose-label {
+      fill: var(--geom-rose);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+  </style>
+  <defs/>
+  <g data-layer="graphics" id="graphics">
+    <rect x="42" y="64" width="420" height="320" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1"/>
+    <rect x="486" y="64" width="352" height="320" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1"/>
+    <path d="M 534 330 L 758 330 A 224 224 0 0 0 534 106 Z" fill="var(--geom-accent-bg)" opacity="0.28"/>
+  </g>
+  <g data-layer="highlights" id="highlights">
+    <circle cx="692.39" cy="171.61" r="9.5" fill="var(--geom-assert-bg)" stroke="var(--geom-assert)" stroke-width="1.4"/>
+  </g>
+  <g data-layer="elements" id="elements">
+    <line x1="70" y1="310" x2="434" y2="310" stroke="var(--geom-axis)" stroke-width="1.8"/>
+    <path d="M 758 330 A 224 224 0 0 0 534 106" fill="none" stroke="var(--geom-muted)" stroke-width="1.4"/>
+    <path d="M 70 310 A 182 182 0 0 1 434 310" fill="none" stroke="var(--geom-assert)" stroke-width="2.20" opacity="0.88"/>
+    <path d="M 70 310 A 91 91 0 0 1 252 310" fill="none" stroke="var(--geom-coincide)" stroke-width="1.85" opacity="0.88"/>
+    <path d="M 252 310 A 91 91 0 0 1 434 310" fill="none" stroke="var(--geom-coincide)" stroke-width="1.85" opacity="0.88"/>
+    <path d="M 70 310 A 60.67 60.67 0 0 1 191.33 310" fill="none" stroke="var(--geom-rose)" stroke-width="1.50" opacity="0.88"/>
+    <path d="M 191.33 310 A 30.33 30.33 0 0 1 252 310" fill="none" stroke="var(--geom-rose)" stroke-width="1.50" opacity="0.88"/>
+    <path d="M 252 310 A 30.33 30.33 0 0 1 312.67 310" fill="none" stroke="var(--geom-rose)" stroke-width="1.50" opacity="0.88"/>
+    <path d="M 312.67 310 A 60.67 60.67 0 0 1 434 310" fill="none" stroke="var(--geom-rose)" stroke-width="1.50" opacity="0.88"/>
+    <line x1="534" y1="330" x2="758" y2="330" stroke="var(--geom-accent)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="746.51" y2="259.16" stroke="var(--geom-rose)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="734.35" y2="229.82" stroke="var(--geom-coincide)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="720.38" y2="205.75" stroke="var(--geom-rose)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="692.39" y2="171.61" stroke="var(--geom-assert)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="658.25" y2="143.62" stroke="var(--geom-rose)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="634.18" y2="129.65" stroke="var(--geom-coincide)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="604.84" y2="117.49" stroke="var(--geom-rose)" stroke-width="1.8" opacity="0.9"/>
+    <line x1="534" y1="330" x2="534" y2="106" stroke="var(--geom-accent)" stroke-width="1.8" opacity="0.9"/>
+  </g>
+  <g data-layer="points" id="points">
+    <circle cx="534" cy="330" r="4.5" fill="var(--geom-fg)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="70" cy="310" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="758" cy="330" r="4.6" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="161" cy="310" r="5.0" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="746.51" cy="259.16" r="4.6" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="191.33" cy="310" r="5.0" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="734.35" cy="229.82" r="4.6" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="215.60" cy="310" r="5.0" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="720.38" cy="205.75" r="4.6" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="252" cy="310" r="5.0" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="692.39" cy="171.61" r="4.6" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="288.40" cy="310" r="5.0" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="658.25" cy="143.62" r="4.6" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="312.67" cy="310" r="5.0" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="634.18" cy="129.65" r="4.6" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="343" cy="310" r="5.0" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="604.84" cy="117.49" r="4.6" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="434" cy="310" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="534" cy="106" r="4.6" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.5"/>
+    <circle cx="66" cy="86" r="4.2" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.3"/>
+    <circle cx="166" cy="86" r="4.2" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.3"/>
+    <circle cx="248" cy="86" r="4.2" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.3"/>
+    <circle cx="356" cy="86" r="4.2" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.3"/>
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="42" y="30" class="title">Goldschmidt Law of Complication (N₀ → N₃)</text>
+    <text x="42" y="48" class="subtitle">Stern–Brocot mediants (p₁+p₂)/(q₁+q₂) · p₂q₁ − p₁q₂ = +1</text>
+    <text x="486" y="30" class="title">Crystal-Zone Normals &amp; Exact Spreads</text>
+    <text x="486" y="48" class="subtitle">Rational Trigonometry spread s = p² / (p² + q²) ∈ Q</text>
+    <text x="252" y="370" text-anchor="middle" class="note-label">N₃ = {0, 1/3, 1/2, 2/3, 1, 3/2, 2, 3, ∞} · |N_g| = 2^g + 1</text>
+    <text x="662" y="370" text-anchor="middle" class="note-label">Adjacent Spread s = 1 / [(p₁²+q₁²)(p₂²+q₂²)]</text>
+    <text x="70" y="330" text-anchor="middle" class="node-label">0</text>
+    <text x="752" y="349" text-anchor="end" class="tick-label">0 (s=0)</text>
+    <text x="161" y="346" text-anchor="middle" class="node-label">1/3</text>
+    <text x="769.27" y="255.21" text-anchor="start" class="tick-label">1/3 (s=1/10)</text>
+    <text x="191.33" y="330" text-anchor="middle" class="node-label">1/2</text>
+    <text x="755.82" y="222.99" text-anchor="start" class="tick-label">1/2 (s=1/5)</text>
+    <text x="215.60" y="346" text-anchor="middle" class="node-label">2/3</text>
+    <text x="740.35" y="196.54" text-anchor="start" class="tick-label">2/3 (s=4/13)</text>
+    <text x="252" y="330" text-anchor="middle" class="node-label">1</text>
+    <text x="709.36" y="159.05" text-anchor="start" class="tick-label">1 (s=1/2)</text>
+    <text x="288.40" y="346" text-anchor="middle" class="node-label">3/2</text>
+    <text x="671.57" y="128.32" text-anchor="start" class="tick-label">3/2 (s=9/13)</text>
+    <text x="312.67" y="330" text-anchor="middle" class="node-label">2</text>
+    <text x="644.91" y="112.97" text-anchor="start" class="tick-label">2 (s=4/5)</text>
+    <text x="343" y="346" text-anchor="middle" class="node-label">3</text>
+    <text x="612.42" y="99.62" text-anchor="start" class="tick-label">3 (s=9/10)</text>
+    <text x="434" y="330" text-anchor="middle" class="node-label">∞</text>
+    <text x="538" y="99" text-anchor="start" class="tick-label">∞ (s=1)</text>
+    <text x="75" y="90" class="gold-label">N₀ (poles)</text>
+    <text x="175" y="90" class="green-label">N₁ (1)</text>
+    <text x="257" y="90" class="cyan-label">N₂ (1/2, 2)</text>
+    <text x="365" y="90" class="rose-label">N₃ (thirds)</text>
+  </g>
+</svg>

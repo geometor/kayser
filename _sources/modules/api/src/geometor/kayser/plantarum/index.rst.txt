@@ -1,0 +1,200 @@
+src.geometor.kayser.plantarum
+=============================
+
+.. py:module:: src.geometor.kayser.plantarum
+
+.. autoapi-nested-parse::
+
+   Botanical harmonics, Fibonacci Lambdoma convergents, and floral symmetries.
+
+   Formalizes the exact mathematical structures underlying Hans Kayser's
+   *Harmonia Plantarum* (1943) in 100% exact symbolic algebra over
+   :math:`\mathbb{Q}` and :math:`\mathbb{Q}(\phi)`:
+
+   - Fibonacci Lambdoma lattice coordinates :math:`(F_n, F_{n+2})` whose ratios
+     :math:`F_n / F_{n+2}` converge alternatingly to the golden divergence fraction
+     :math:`\phi^{-2} = \frac{3 - \sqrt{5}}{2}` (and duals :math:`(F_{n+2}, F_n) \to \phi^2`).
+   - Exact diamond identity :math:`(F_n - F_{n+2},\; F_n + F_{n+2}) = (-F_{n+1},\; L_{n+1})`,
+     uniting Fibonacci numbers with Lucas numbers along the phyllotaxis spiral ray.
+   - Exact Cassini identity :math:`F_{n+1}^2 - F_n F_{n+2} = (-1)^n`.
+   - Exact 3-fold, 5-fold, and 6-fold floral harmonic ratios and Rational Trigonometry
+     spreads, including the pentagonal sum law
+     :math:`\operatorname{spread}(\pi/5) + \operatorname{spread}(2\pi/5) = 5/4`
+     (the exact Ptolemaic major third!).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.kayser.plantarum.PHI
+   src.geometor.kayser.plantarum.PHI_SQ
+   src.geometor.kayser.plantarum.PHI_INV_SQ
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kayser.plantarum.FibonacciLambdomaPoint
+   src.geometor.kayser.plantarum.FloralSymmetryRecord
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.plantarum.verify_cassini_identity
+   src.geometor.kayser.plantarum.fibonacci_lambdoma_point
+   src.geometor.kayser.plantarum.fibonacci_lambdoma_chain
+   src.geometor.kayser.plantarum.floral_symmetry_catalog
+   src.geometor.kayser.plantarum.verify_pentagonal_third_identity
+
+
+Module Contents
+---------------
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: PHI_SQ
+   :type:  sympy.Expr
+
+.. py:data:: PHI_INV_SQ
+   :type:  sympy.Expr
+
+.. py:class:: FibonacciLambdomaPoint
+
+   Exact Fibonacci phyllotaxis lattice node :math:`(F_n, F_{n+2})` in the Lambdoma.
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: p
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: q
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: dual_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: diamond_coords
+      :type:  tuple[sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: lucas_depth
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: cassini_value
+      :type:  sympy.Integer
+
+
+   .. py:attribute:: divergence_error
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: octave_reduced
+      :type:  sympy.Rational
+
+
+.. py:class:: FloralSymmetryRecord
+
+   Exact harmonic and Rational Trigonometry record for a botanical floral symmetry class.
+
+
+   .. py:attribute:: fold
+      :type:  int
+
+
+   .. py:attribute:: botanical_group
+      :type:  str
+
+
+   .. py:attribute:: harmonic_ratios
+      :type:  tuple[sympy.Rational, ...]
+
+
+   .. py:attribute:: central_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: half_angle_spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: algebraic_field
+      :type:  str
+
+
+.. py:function:: verify_cassini_identity(n: int) -> tuple[sympy.Integer, bool]
+
+   Verify Cassini's exact identity :math:`F_{n+1}^2 - F_n F_{n+2} = (-1)^n`.
+
+   :param n: Positive integer index :math:`n \ge 1`.
+
+   :returns: Tuple ``(lhs_value, holds)`` where ``lhs_value == sp.Integer((-1) ** n)``.
+
+   :raises ValueError: If ``n < 1``.
+
+
+.. py:function:: fibonacci_lambdoma_point(n: int) -> FibonacciLambdomaPoint
+
+   Construct the exact Fibonacci Lambdoma node :math:`(F_n, F_{n+2})` at index ``n``.
+
+   Verifies both Cassini's identity :math:`F_{n+1}^2 - F_n F_{n+2} = (-1)^n` and the
+   diamond Lucas-depth identity :math:`(F_n - F_{n+2}, F_n + F_{n+2}) = (-F_{n+1}, L_{n+1})`.
+
+   :param n: Positive Fibonacci index :math:`n \ge 1`.
+
+   :returns: Verified :class:`FibonacciLambdomaPoint`.
+
+
+.. py:function:: fibonacci_lambdoma_chain(count: int = 8) -> list[FibonacciLambdomaPoint]
+
+   Generate the first ``count`` Fibonacci Lambdoma phyllotaxis nodes :math:`(F_n, F_{n+2})`.
+
+   Produces the canonical botanical divergence sequence
+   :math:`1/2, 1/3, 2/5, 3/8, 5/13, 8/21, 13/34, 21/55, \dots \to \phi^{-2}`.
+
+   :param count: Number of consecutive phyllotaxis convergents (default ``8``).
+
+   :returns: Ordered list of :class:`FibonacciLambdomaPoint` records for ``n = 1..count``.
+
+
+.. py:function:: floral_symmetry_catalog() -> list[FloralSymmetryRecord]
+
+   Return the exact 3-, 5-, and 6-fold floral harmonic symmetry catalog.
+
+   Links monocotyledon (3- and 6-fold) and pentamerous dicotyledon (5-fold) blossoms
+   to exact 3-limit/5-limit musical ratios and Rational Trigonometry spreads over
+   :math:`\mathbb{Q}` and :math:`\mathbb{Q}(\phi)`.
+
+   :returns: Ordered list of three :class:`FloralSymmetryRecord` entries.
+
+
+.. py:function:: verify_pentagonal_third_identity() -> tuple[sympy.Rational, bool]
+
+   Prove :math:`\operatorname{spread}(\pi/5) + \operatorname{spread}(2\pi/5) = 5/4`.
+
+   Demonstrates that the sum of the exact pentagonal half-angle spread
+   :math:`(3 - \phi)/4` and central spread :math:`(2 + \phi)/4` cancels :math:`\sqrt{5}`
+   identically to yield the exact 5-limit Ptolemaic major third :math:`5/4`.
+
+   :returns: Tuple ``(exact_sum, holds)`` where ``exact_sum == sp.Rational(5, 4)``.
+
+

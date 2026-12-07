@@ -1,0 +1,397 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Exact Just-Intonation Tuning Engine &amp; Interactive Web Audio Lambdoma Studio — Harmonik and The Lambdoma • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/kayser/catalog/07_just_intonation_studio/" />
+  <meta name="description" content="Every pitch ratio in geometor.kayser.audio remains an exact positive sympy.Rational through scale construction and Scala .scl export, deferring floating-point evaluation strictly to final…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Exact Just-Intonation Tuning Engine &amp; Interactive Web Audio Lambdoma Studio — Harmonik and The Lambdoma • GEOMETOR" />
+  <meta property="og:description" content="Every pitch ratio in geometor.kayser.audio remains an exact positive sympy.Rational through scale construction and Scala .scl export, deferring floating-point evaluation strictly to final…" />
+  <meta property="og:url" content="https://geometor.github.io/kayser/catalog/07_just_intonation_studio/" />
+  <meta property="og:image" content="https://geometor.github.io/kayser/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Harmonik and The Lambdoma — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Exact Just-Intonation Tuning Engine &amp; Interactive Web Audio Lambdoma Studio — Harmonik and The Lambdoma • GEOMETOR" />
+  <meta name="twitter:description" content="Every pitch ratio in geometor.kayser.audio remains an exact positive sympy.Rational through scale construction and Scala .scl export, deferring floating-point evaluation strictly to final…" />
+  <meta name="twitter:image" content="https://geometor.github.io/kayser/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Harmonik and The Lambdoma — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=53e6dcd8" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR kayser"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">kayser</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Harmonik and The Lambdoma</a>
+        </li>
+        <li>
+          <a href="../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../modules/index.html"  >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="catalog/07_just_intonation_studio/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Harmonik and The Lambdoma</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">VII. Just-Intonation Audio Studio</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../06_paestum_proportions/index.html" title="The Doric Temples at Paestum: Exact Architectural Harmonic Ratios">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../08_thimus_and_archival_lineage/index.html" title="Albert von Thimus (1868/1876), Homonym Disambiguation &amp; Archival Lineage"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="exact-just-intonation-tuning-engine-interactive-web-audio-lambdoma-studio">
+        <span id="kayser-07"></span><h1>Exact Just-Intonation Tuning Engine &amp; Interactive Web Audio Lambdoma Studio<a class="headerlink" href="#exact-just-intonation-tuning-engine-interactive-web-audio-lambdoma-studio" title="Link to this heading">¶</a></h1>
+        <div class="enunciation">Every pitch ratio in <code class="xref py py-mod docutils literal notranslate"><span class="pre">geometor.kayser.audio</span></code> remains an exact positive
+        <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.Rational</span></code> through scale construction and Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code> export, deferring
+        floating-point evaluation strictly to final hardware serialization boundaries: 14-bit
+        per-channel MIDI pitch-bend words (centered at <code class="docutils literal notranslate"><span class="pre">8192</span></code>) and 16-bit signed PCM WAV
+        phase synthesis. Click any <span class="math notranslate nohighlight">\((p, q)\)</span> node in the interactive studio below to hear
+        beat-free <a class="term-ref glossary-term" id="occ-term-just-intonation-1" href="../../glossary.html#term-just-intonation" data-term="just-intonation" title="Glossary: The exact projective reciprocal involution \iota(p / q) = q / p exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with the…">Just Intonation</a> directly in your browser.</div>
+        <section class="level-2" id="catalog-provenance">
+        <h2>Catalog Provenance<a class="headerlink" href="#catalog-provenance" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 26.0%" />
+        <col style="width: 74.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p><strong>Catalog ID</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">KAYSER-07</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Acoustic &amp; Software Scope</strong></p></td>
+        <td><p>Scala <code class="docutils literal notranslate"><span class="pre">.scl</span></code>, Standard MIDI File (SMF Type 0), 16-bit Mono PCM WAV &amp; Web Audio API</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>Algebraic Field</strong></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\mathbb{Q}^+\)</span> (exact rational ratios; hardware quantization only at export boundary)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Exact SymPy Validators</strong></p></td>
+        <td><p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.audio.export_scala_scl()</span></code>,
+        <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.audio.export_midi_bytes()</span></code>,
+        <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.audio.export_wav_bytes()</span></code>,
+        <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.audio.midi_note_and_pitch_bend()</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>Standalone Studio Asset</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">docsrc/_static/js/lambdoma_audio.js</span></code> (zero inline <code class="docutils literal notranslate"><span class="pre">&lt;script&gt;</span></code> inside any SVG)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>GEOMETOR Concordance</strong></p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/kepler/">geometor/kepler</a>,
+        <a class="reference external" href="https://geometor.github.io/wildberger/">geometor/wildberger</a></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="interactive-web-audio-lambdoma-studio">
+        <h2>Interactive Web Audio Lambdoma Studio<a class="headerlink" href="#interactive-web-audio-lambdoma-studio" title="Link to this heading">¶</a></h2>
+        <p>Toggle <strong>View: Matrix / Diamond</strong>, switch between <strong>Monochord</strong>, <strong>Pure Sine</strong>, and
+        <strong>Harmonic Organ</strong> timbres, enable <strong>Chord Hold</strong> to build beat-free polyphonic harmonies,
+        or audition the <em>Dur</em> Major (<span class="math notranslate nohighlight">\(4:5:6\)</span>), <em>Moll</em> Minor (<span class="math notranslate nohighlight">\(10:12:15\)</span>), Pythagorean
+        Tetractys, Septimal Seventh, and Paestum Hera II presets. Download exact <code class="docutils literal notranslate"><span class="pre">.scl</span></code> or
+        <code class="docutils literal notranslate"><span class="pre">.wav</span></code> files directly from your active chord selection.</p>
+        <div id="kayser-lambdoma-studio" class="kayser-lambdoma-studio" data-order="8">
+          <p>Enable JavaScript to launch the interactive Web Audio Lambdoma Studio.</p>
+        </div></section>
+        <section class="level-2" id="exact-serialization-mathematics">
+        <h2>Exact Serialization Mathematics<a class="headerlink" href="#exact-serialization-mathematics" title="Link to this heading">¶</a></h2>
+        <ol class="arabic">
+        <li><p><strong>Scala ``.scl`` Exact Rational Output</strong> (<a class="term-ref glossary-term" id="occ-term-scala-format-1" href="../../glossary.html#term-scala-format" data-term="scala-format" title="Glossary: The exact projective reciprocal involution \iota(p / q) = q / p exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with the…">Scala Format</a>):
+        Given any positive rational collection <span class="math notranslate nohighlight">\(\{p_i / q_i\}\)</span>, <code class="xref py py-func docutils literal notranslate"><span class="pre">export_scala_scl()</span></code>
+        validates zero-float purity via <code class="xref py py-func docutils literal notranslate"><span class="pre">assert_no_floats()</span></code>, strips
+        implicit unison <span class="math notranslate nohighlight">\(1/1\)</span>, sorts ascending, and writes exact integer fractions <code class="docutils literal notranslate"><span class="pre">p/q</span></code>
+        (e.g., <code class="docutils literal notranslate"><span class="pre">5/4</span></code>, <code class="docutils literal notranslate"><span class="pre">3/2</span></code>, <code class="docutils literal notranslate"><span class="pre">2/1</span></code>)—never decimal cents approximations.</p></li>
+        <li><p><strong>Multi-Channel 14-Bit Pitch-Bend MIDI (SMF Type 0)</strong>:
+        For a target exact ratio <span class="math notranslate nohighlight">\(p / q\)</span> relative to MIDI root <span class="math notranslate nohighlight">\(m_0\)</span> (default <code class="docutils literal notranslate"><span class="pre">60</span></code> =
+        middle C) with pitch-bend half-range <span class="math notranslate nohighlight">\(B = 2\)</span> semitones, the hardware MIDI note
+        <span class="math notranslate nohighlight">\(m\)</span> and exact 14-bit pitch-bend integer <span class="math notranslate nohighlight">\(w \in [0, 16383]\)</span> are</p>
+        <div class="math notranslate nohighlight">
+        \[\Delta s = 12 \log_2\!\left(\frac{p}{q}\right),
+        \qquad
+        m = m_0 + \operatorname{round}(\Delta s),
+        \qquad
+        w = 8192 + \operatorname{round}\!\left(\frac{\Delta s - (m - m_0)}{B}\cdot 8192\right).\]</div>
+        <p>In <code class="docutils literal notranslate"><span class="pre">chord=True</span></code> mode, <code class="xref py py-func docutils literal notranslate"><span class="pre">export_midi_bytes()</span></code> routes each voice
+        to its own MIDI channel (skipping percussion channel 9) so simultaneous chord pitches
+        preserve independent exact just-intonation offsets.</p>
+        </li>
+        <li><p><strong>16-Bit Signed PCM WAV Synthesis</strong>:
+        Starting from exact rational frequencies <span class="math notranslate nohighlight">\(f_j = f_0 \cdot (p_j / q_j)\)</span> (defaulting
+        to scientific Pythagorean pitch <span class="math notranslate nohighlight">\(f_0 = 256\,\mathrm{Hz} = 2^8\,\mathrm{Hz}\)</span>) and
+        exact rational partial weights <span class="math notranslate nohighlight">\(\{(k, a_k)\}\)</span>, sample phases
+        <span class="math notranslate nohighlight">\(\varphi_{j,k}[n] = \frac{2\pi k f_j n}{f_s}\)</span> are evaluated exclusively inside the
+        final PCM rendering loop with a smooth raised-cosine attack/release envelope.</p></li>
+        </ol>
+        </section>
+        <section class="level-2" id="canonical-just-intonation-reference-table">
+        <h2>Canonical Just-Intonation Reference Table<a class="headerlink" href="#canonical-just-intonation-reference-table" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 24.0%" />
+        <col style="width: 14.0%" />
+        <col style="width: 18.0%" />
+        <col style="width: 22.0%" />
+        <col style="width: 22.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Interval</p></th>
+        <th class="head"><p>Exact Ratio</p></th>
+        <th class="head"><p>Prime Limit</p></th>
+        <th class="head"><p>12-TET Offset (cents)</p></th>
+        <th class="head"><p>14-Bit MIDI Bend (C4)</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p>Unison</p></td>
+        <td><p><span class="math notranslate nohighlight">\(1/1\)</span></p></td>
+        <td><p>1-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">0.00</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">60</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">8192</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Pythagorean Whole Tone</p></td>
+        <td><p><span class="math notranslate nohighlight">\(9/8\)</span></p></td>
+        <td><p>3-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">+3.91</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">62</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">8352</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Just Minor Third (<em>Moll</em>)</p></td>
+        <td><p><span class="math notranslate nohighlight">\(6/5\)</span></p></td>
+        <td><p>5-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">+15.64</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">63</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">8833</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Just Major Third (<em>Dur</em>)</p></td>
+        <td><p><span class="math notranslate nohighlight">\(5/4\)</span></p></td>
+        <td><p>5-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">−13.69</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">64</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">7631</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Perfect Fourth</p></td>
+        <td><p><span class="math notranslate nohighlight">\(4/3\)</span></p></td>
+        <td><p>3-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">−1.96</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">65</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">8112</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Perfect Fifth</p></td>
+        <td><p><span class="math notranslate nohighlight">\(3/2\)</span></p></td>
+        <td><p>3-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">+1.96</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">67</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">8272</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Septimal Seventh</p></td>
+        <td><p><span class="math notranslate nohighlight">\(7/4\)</span></p></td>
+        <td><p>7-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">−31.17</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">70</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">6915</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Octave</p></td>
+        <td><p><span class="math notranslate nohighlight">\(2/1\)</span></p></td>
+        <td><p>2-limit</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">0.00</span> <span class="pre">¢</span></code></p></td>
+        <td><p>Note <code class="docutils literal notranslate"><span class="pre">72</span></code>, Bend <code class="docutils literal notranslate"><span class="pre">8192</span></code></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../06_paestum_proportions/index.html" title="The Doric Temples at Paestum: Exact Architectural Harmonic Ratios">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Harmonik and The Lambdoma</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../08_thimus_and_archival_lineage/index.html" title="Albert von Thimus (1868/1876), Homonym Disambiguation &amp; Archival Lineage"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Harmonik and The Lambdoma</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.341-000000/index.html">Complete kayser Exact Symbolic Harmonics Catalog Lab</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/lambdoma.html">lambdoma</a></li>
+        <li><a href="../../tags/straightedge.html">straightedge</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/catalog.html">catalog</a></li>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/kayser" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/kayser/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/lambdoma_audio.js?v=f4dddbcd"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+src.geometor.kayser.paestum
+===========================
+
+.. py:module:: src.geometor.kayser.paestum
+
+.. autoapi-nested-parse::
+
+   Exact rational Doric architectural proportions for the three temples at Paestum.
+
+   Formalizes the classical architectural harmonic ratios analyzed in Hans Kayser's
+   *Paestum: Die Nomoi der drei altgriechischen Tempel zu Paestum* (1958) strictly as
+   original exact rational invariants over :math:`\mathbb{Q}^+`:
+
+   1. **Temple of Hera I ("Basilica", ca. 550 BCE)** — Enneastyle peristyle
+      :math:`9 \times 18` columns (:math:`9 : 18 = 1 : 2`, exact octave *Diapason*),
+      intercolumniation bays :math:`8 : 17`, archaic Doric elevation ratios.
+   2. **Temple of Athena ("Temple of Ceres", ca. 500 BCE)** — Hexastyle peristyle
+      :math:`6 \times 13` columns (:math:`6 : 13`, octave-reduced flank ratio
+      :math:`13 / 12`), intercolumniation bays :math:`5 : 12`, classical stylobate
+      harmonic model :math:`4 : 9` (:math:`9 / 4 \to 9 / 8`, Pythagorean whole tone).
+   3. **Temple of Hera II ("Temple of Poseidon", ca. 460 BCE)** — Hexastyle peristyle
+      :math:`6 \times 14` columns (:math:`6 : 14 = 3 : 7`, octave-reduced flank ratio
+      :math:`7 / 6`, exact septimal minor third), intercolumniation bays :math:`5 : 13`,
+      stylobate harmonic model :math:`2 : 5` (:math:`5 / 2 \to 5 / 4`, Ptolemaic major third).
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kayser.paestum.HarmonicProportion
+   src.geometor.kayser.paestum.PaestumTempleSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.paestum.get_paestum_temples
+   src.geometor.kayser.paestum.temple_harmonic_intervals
+   src.geometor.kayser.paestum.verify_paestum_ratios
+
+
+Module Contents
+---------------
+
+.. py:class:: HarmonicProportion
+
+   Single exact rational architectural proportion mapped to a Lambdoma interval.
+
+
+   .. py:attribute:: element
+      :type:  str
+
+
+   .. py:attribute:: raw_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: reciprocal_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: octave_reduced
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: prime_limit
+      :type:  int
+
+
+   .. py:attribute:: limit_class
+      :type:  str
+
+
+   .. py:attribute:: interval_name
+      :type:  str
+
+
+.. py:class:: PaestumTempleSpec
+
+   Exact symbolic proportional specification for one Doric temple at Paestum.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: traditional_name
+      :type:  str
+
+
+   .. py:attribute:: date_label
+      :type:  str
+
+
+   .. py:attribute:: front_columns
+      :type:  int
+
+
+   .. py:attribute:: flank_columns
+      :type:  int
+
+
+   .. py:attribute:: column_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: flank_to_front_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: bay_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: proportions
+      :type:  tuple[HarmonicProportion, ...]
+
+
+.. py:function:: get_paestum_temples() -> list[PaestumTempleSpec]
+
+   Return the exact rational specifications of the three Doric temples at Paestum.
+
+   :returns: Ordered list ``[Hera I (Basilica), Athena (Ceres), Hera II (Poseidon)]``.
+
+
+.. py:function:: temple_harmonic_intervals(temple: PaestumTempleSpec) -> list[sympy.Rational]
+
+   Extract the sorted unique octave-reduced harmonic intervals of a Paestum temple.
+
+   :param temple: A :class:`PaestumTempleSpec` record.
+
+   :returns: Sorted list of unique exact :class:`sympy.Rational` ratios in :math:`[1, 2)`.
+
+
+.. py:function:: verify_paestum_ratios() -> bool
+
+   Verify exact reduced column, bay, and harmonic proportion invariants for all three temples.
+
+   Checks:
+   - Hera I: ``9:18 == 1/2``, bays ``8/17``
+   - Athena: ``6:13 == 6/13``, bays ``5/12`` (octave-reduced ``6/5`` minor third!)
+   - Hera II: ``6:14 == 3/7``, bays ``5/13`` (flank/front ``7/3 -> 7/6`` septimal third!)
+
+   :returns: ``True`` iff every symbolic identity verifies without floating-point atoms.
+
+

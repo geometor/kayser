@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 554" width="880" height="554" class="geometor-svg euclid-graphic kayser-diagram" data-graphic-id="kayser-lambdoma-diamond">
+  <style>
+    .kayser-diagram {
+      --geom-canvas-bg: transparent;
+      --geom-fg: #e2e8f0;
+      --geom-muted: #94a3b8;
+      --geom-grid: rgba(148, 163, 184, 0.22);
+      --geom-axis: #94a3b8;
+      --geom-accent: #e8b85a;
+      --geom-accent-bg: rgba(232, 184, 90, 0.16);
+      --geom-assert: #5ec27e;
+      --geom-assert-bg: rgba(94, 194, 126, 0.14);
+      --geom-coincide: #38bdf8;
+      --geom-coincide-bg: rgba(56, 189, 248, 0.14);
+      --geom-rose: #fb7185;
+      --geom-rose-bg: rgba(251, 113, 133, 0.14);
+      --geom-panel-stroke: rgba(148, 163, 184, 0.28);
+      --geom-point-stroke: #0f172a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', system-ui, sans-serif;
+      --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family: var(--geom-font-sans);
+    }
+    @media (prefers-color-scheme: light) {
+      .kayser-diagram {
+        --geom-fg: #18181b;
+        --geom-muted: #52525b;
+        --geom-grid: rgba(82, 82, 91, 0.18);
+        --geom-axis: #52525b;
+        --geom-accent: #b07f10;
+        --geom-accent-bg: rgba(176, 127, 16, 0.14);
+        --geom-assert: #15803d;
+        --geom-assert-bg: rgba(21, 128, 61, 0.12);
+        --geom-coincide: #0284c7;
+        --geom-coincide-bg: rgba(2, 132, 199, 0.12);
+        --geom-rose: #be123c;
+        --geom-rose-bg: rgba(190, 18, 60, 0.12);
+        --geom-panel-stroke: rgba(82, 82, 91, 0.24);
+        --geom-point-stroke: #ffffff;
+      }
+    }
+    body.light-mode .kayser-diagram,
+    [data-theme="light"] .kayser-diagram,
+    [data-geom-theme="light"] .kayser-diagram {
+      --geom-fg: #18181b;
+      --geom-muted: #52525b;
+      --geom-grid: rgba(82, 82, 91, 0.18);
+      --geom-axis: #52525b;
+      --geom-accent: #b07f10;
+      --geom-accent-bg: rgba(176, 127, 16, 0.14);
+      --geom-assert: #15803d;
+      --geom-assert-bg: rgba(21, 128, 61, 0.12);
+      --geom-coincide: #0284c7;
+      --geom-coincide-bg: rgba(2, 132, 199, 0.12);
+      --geom-rose: #be123c;
+      --geom-rose-bg: rgba(190, 18, 60, 0.12);
+      --geom-panel-stroke: rgba(82, 82, 91, 0.24);
+      --geom-point-stroke: #ffffff;
+    }
+    .kayser-diagram .title {
+      fill: var(--geom-fg);
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .subtitle {
+      fill: var(--geom-muted);
+      font-size: 11px;
+    }
+    .kayser-diagram .tick-label {
+      fill: var(--geom-muted);
+      font-family: var(--geom-font-mono);
+      font-size: 10px;
+    }
+    .kayser-diagram .node-label {
+      fill: var(--geom-fg);
+      font-family: var(--geom-font-mono);
+      font-size: 9.5px;
+      font-weight: 600;
+    }
+    .kayser-diagram .note-label {
+      fill: var(--geom-fg);
+      font-family: var(--geom-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .kayser-diagram .gold-label {
+      fill: var(--geom-accent);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .green-label {
+      fill: var(--geom-assert);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .cyan-label {
+      fill: var(--geom-coincide);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .kayser-diagram .rose-label {
+      fill: var(--geom-rose);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+  </style>
+  <defs/>
+  <g data-layer="graphics" id="graphics">
+    <polygon points="440,128 762,310 440,492" fill="var(--geom-accent-bg)" opacity="0.32"/>
+    <polygon points="440,128 440,492 118,310" fill="var(--geom-coincide-bg)" opacity="0.32"/>
+    <polygon points="440,128 762,310 440,492 118,310" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1.3"/>
+  </g>
+  <g data-layer="highlights" id="highlights">
+    <circle cx="440" cy="76" r="9.5" fill="var(--geom-accent-bg)" stroke="var(--geom-accent)" stroke-width="1.4"/>
+    <circle cx="440" cy="180" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="532" cy="232" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="624" cy="284" r="6.8" fill="none" stroke="var(--geom-assert)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="716" cy="336" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="440" cy="232" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="578" cy="310" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="348" cy="232" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="440" cy="284" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="532" cy="336" r="6.8" fill="none" stroke="var(--geom-assert)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="624" cy="388" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="440" cy="336" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="256" cy="284" r="6.8" fill="none" stroke="var(--geom-assert)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="302" cy="310" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="348" cy="336" r="6.8" fill="none" stroke="var(--geom-assert)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="440" cy="388" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="532" cy="440" r="6.8" fill="none" stroke="var(--geom-assert)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="440" cy="440" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="164" cy="336" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="256" cy="388" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="348" cy="440" r="6.8" fill="none" stroke="var(--geom-assert)" stroke-width="0.9" opacity="0.55"/>
+    <circle cx="440" cy="492" r="6.8" fill="none" stroke="var(--geom-accent)" stroke-width="0.9" opacity="0.55"/>
+  </g>
+  <g data-layer="elements" id="elements">
+    <line x1="440" y1="128" x2="118" y2="310" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="440" y1="128" x2="762" y2="310" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="486" y1="154" x2="164" y2="336" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="394" y1="154" x2="716" y2="336" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="532" y1="180" x2="210" y2="362" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="348" y1="180" x2="670" y2="362" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="578" y1="206" x2="256" y2="388" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="302" y1="206" x2="624" y2="388" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="624" y1="232" x2="302" y2="414" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="256" y1="232" x2="578" y2="414" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="670" y1="258" x2="348" y2="440" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="210" y1="258" x2="532" y2="440" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="716" y1="284" x2="394" y2="466" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="164" y1="284" x2="486" y2="466" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="762" y1="310" x2="440" y2="492" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="118" y1="310" x2="440" y2="492" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="440" y1="76" x2="164" y2="336" stroke="var(--geom-muted)" stroke-width="0.85" stroke-dasharray="3 3" opacity="0.45"/>
+    <line x1="440" y1="76" x2="256" y2="284" stroke="var(--geom-muted)" stroke-width="0.85" stroke-dasharray="3 3" opacity="0.45"/>
+    <line x1="440" y1="76" x2="256" y2="388" stroke="var(--geom-accent)" stroke-width="1.50" opacity="0.88"/>
+    <line x1="440" y1="76" x2="302" y2="362" stroke="var(--geom-rose)" stroke-width="1.30" opacity="0.88"/>
+    <line x1="440" y1="76" x2="348" y2="336" stroke="var(--geom-assert)" stroke-width="1.90" opacity="0.88"/>
+    <line x1="440" y1="76" x2="348" y2="440" stroke="var(--geom-assert)" stroke-width="1.50" opacity="0.88"/>
+    <line x1="440" y1="76" x2="394" y2="310" stroke="var(--geom-coincide)" stroke-width="1.80" opacity="0.88"/>
+    <line x1="440" y1="76" x2="394" y2="362" stroke="var(--geom-coincide)" stroke-width="1.40" opacity="0.88"/>
+    <line x1="440" y1="76" x2="440" y2="492" stroke="var(--geom-accent)" stroke-width="2.30" opacity="0.88"/>
+    <line x1="440" y1="76" x2="486" y2="362" stroke="var(--geom-coincide)" stroke-width="1.40" opacity="0.88"/>
+    <line x1="440" y1="76" x2="486" y2="310" stroke="var(--geom-coincide)" stroke-width="1.80" opacity="0.88"/>
+    <line x1="440" y1="76" x2="532" y2="440" stroke="var(--geom-assert)" stroke-width="1.50" opacity="0.88"/>
+    <line x1="440" y1="76" x2="532" y2="336" stroke="var(--geom-assert)" stroke-width="1.90" opacity="0.88"/>
+    <line x1="440" y1="76" x2="578" y2="362" stroke="var(--geom-rose)" stroke-width="1.30" opacity="0.88"/>
+    <line x1="440" y1="76" x2="624" y2="388" stroke="var(--geom-accent)" stroke-width="1.50" opacity="0.88"/>
+    <line x1="440" y1="76" x2="624" y2="284" stroke="var(--geom-muted)" stroke-width="0.85" stroke-dasharray="3 3" opacity="0.45"/>
+    <line x1="440" y1="76" x2="716" y2="336" stroke="var(--geom-muted)" stroke-width="0.85" stroke-dasharray="3 3" opacity="0.45"/>
+  </g>
+  <g data-layer="points" id="points">
+    <circle cx="440" cy="76" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.8"/>
+    <circle cx="440" cy="128" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="486" cy="154" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="532" cy="180" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="578" cy="206" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="624" cy="232" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="670" cy="258" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="716" cy="284" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="762" cy="310" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="394" cy="154" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="180" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="486" cy="206" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="532" cy="232" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="578" cy="258" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="624" cy="284" r="3.80" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="670" cy="310" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="716" cy="336" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="348" cy="180" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="394" cy="206" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="232" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="486" cy="258" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="532" cy="284" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="578" cy="310" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="624" cy="336" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="670" cy="362" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="302" cy="206" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="348" cy="232" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="394" cy="258" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="284" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="486" cy="310" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="532" cy="336" r="3.80" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="578" cy="362" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="624" cy="388" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="256" cy="232" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="302" cy="258" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="348" cy="284" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="394" cy="310" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="336" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="486" cy="362" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="532" cy="388" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="578" cy="414" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="210" cy="258" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="256" cy="284" r="3.80" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="302" cy="310" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="348" cy="336" r="3.80" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="394" cy="362" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="388" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="486" cy="414" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="532" cy="440" r="3.80" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="164" cy="284" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="210" cy="310" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="256" cy="336" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="302" cy="362" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="348" cy="388" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="394" cy="414" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="440" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="486" cy="466" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="118" cy="310" r="5.40" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="164" cy="336" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="210" cy="362" r="5.40" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="256" cy="388" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="302" cy="414" r="5.40" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="348" cy="440" r="3.80" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="394" cy="466" r="5.40" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+    <circle cx="440" cy="492" r="3.80" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.2"/>
+    <circle cx="132" cy="528" r="4.6" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.4"/>
+    <circle cx="322" cy="528" r="4.6" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.4"/>
+    <circle cx="500" cy="528" r="4.6" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.4"/>
+    <circle cx="686" cy="528" r="4.6" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.4"/>
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="440" y="28" text-anchor="middle" class="title">8 × 8 Diamond Lambdoma Lattice &amp; Projective Tonwertstrahlen</text>
+    <text x="440" y="46" text-anchor="middle" class="subtitle">Exact embedding (p − q, p + q) anchored at (0, 0) · 64 nodes · 43 distinct rays in P¹(Q⁺)</text>
+    <text x="440" y="62" text-anchor="middle" class="gold-label">0/0 Anchor (0, 0)</text>
+    <text x="150" y="138" text-anchor="middle" class="cyan-label">← MOLL (Undertones · p &lt; q)</text>
+    <text x="730" y="138" text-anchor="middle" class="gold-label">DUR (Overtones · p &gt; q) →</text>
+    <text x="440" y="119" text-anchor="middle" class="node-label">1/1</text>
+    <text x="486" y="145.50" text-anchor="middle" class="node-label">2/1</text>
+    <text x="532" y="171.50" text-anchor="middle" class="node-label">3/1</text>
+    <text x="578" y="197.50" text-anchor="middle" class="node-label">4/1</text>
+    <text x="624" y="223.50" text-anchor="middle" class="node-label">5/1</text>
+    <text x="762" y="301.50" text-anchor="middle" class="node-label">8/1</text>
+    <text x="394" y="145.50" text-anchor="middle" class="node-label">1/2</text>
+    <text x="440" y="171" text-anchor="middle" class="node-label">2/2</text>
+    <text x="486" y="197.50" text-anchor="middle" class="node-label">3/2</text>
+    <text x="578" y="249.50" text-anchor="middle" class="node-label">5/2</text>
+    <text x="348" y="171.50" text-anchor="middle" class="node-label">1/3</text>
+    <text x="394" y="197.50" text-anchor="middle" class="node-label">2/3</text>
+    <text x="486" y="249.50" text-anchor="middle" class="node-label">4/3</text>
+    <text x="532" y="275.50" text-anchor="middle" class="node-label">5/3</text>
+    <text x="302" y="197.50" text-anchor="middle" class="node-label">1/4</text>
+    <text x="394" y="249.50" text-anchor="middle" class="node-label">3/4</text>
+    <text x="440" y="275" text-anchor="middle" class="node-label">4/4</text>
+    <text x="486" y="301.50" text-anchor="middle" class="node-label">5/4</text>
+    <text x="578" y="376.50" text-anchor="middle" class="node-label">7/4</text>
+    <text x="256" y="223.50" text-anchor="middle" class="node-label">1/5</text>
+    <text x="302" y="249.50" text-anchor="middle" class="node-label">2/5</text>
+    <text x="348" y="275.50" text-anchor="middle" class="node-label">3/5</text>
+    <text x="394" y="301.50" text-anchor="middle" class="node-label">4/5</text>
+    <text x="486" y="376.50" text-anchor="middle" class="node-label">6/5</text>
+    <text x="578" y="428.50" text-anchor="middle" class="node-label">8/5</text>
+    <text x="394" y="376.50" text-anchor="middle" class="node-label">5/6</text>
+    <text x="302" y="376.50" text-anchor="middle" class="node-label">4/7</text>
+    <text x="118" y="301.50" text-anchor="middle" class="node-label">1/8</text>
+    <text x="302" y="428.50" text-anchor="middle" class="node-label">5/8</text>
+    <text x="440" y="483" text-anchor="middle" class="node-label">8/8</text>
+    <text x="142" y="532" class="gold-label">1/2-Limit (Octave/Unison)</text>
+    <text x="332" y="532" class="green-label">3-Limit (Pythagorean)</text>
+    <text x="510" y="532" class="cyan-label">5-Limit (Ptolemaic/Just)</text>
+    <text x="696" y="532" class="rose-label">7-Limit (Septimal)</text>
+  </g>
+</svg>

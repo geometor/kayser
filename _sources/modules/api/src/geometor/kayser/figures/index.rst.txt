@@ -1,0 +1,110 @@
+src.geometor.kayser.figures
+===========================
+
+.. py:module:: src.geometor.kayser.figures
+
+.. autoapi-nested-parse::
+
+   Theme-adaptive 5-layer ``.euclid-graphic`` SVG figure generators for ``geometor.kayser``.
+
+   Produces four calibrated, zero-JavaScript vector figures built strictly from exact
+   symbolic computations in :mod:`geometor.kayser`:
+
+   1. ``kayser_lambdoma_diamond.svg`` — :math:`8 \times 8` Diamond Lambdoma
+      :math:`(p - q, p + q)` anchored at :math:`(0, 0)` with projective
+      *Tonwertstrahlen* rays and prime-limit color coding.
+   2. ``kayser_dur_moll_duality.svg`` — Projective *Dur* (Major :math:`4:5:6`) vs
+      *Moll* (Minor :math:`15:12:10`) reciprocal involution and monochord harmonic
+      conjugate transversal :math:`(1, 2; 4/3, 0) = -1`.
+   3. ``kayser_teilungskanon.svg`` — Pure straightedge-only Villard de Honnecourt
+      harmonic square rendered directly through :func:`geometor.explorer.render.render_model_svg`.
+   4. ``kayser_ektypik_complication.svg`` — Victor Goldschmidt's Law of Complication
+      (:math:`N_0 \to N_3`) Farey / Stern–Brocot mediant arcs and crystal-zone face spreads.
+
+   .. note:: Never overwrites ``docsrc/_static/medallion.svg`` (preserved from Portrait Study 44).
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.figures.render_lambdoma_diamond_svg
+   src.geometor.kayser.figures.render_dur_moll_duality_svg
+   src.geometor.kayser.figures.render_teilungskanon_svg
+   src.geometor.kayser.figures.render_ektypik_complication_svg
+   src.geometor.kayser.figures.generate_all_figures
+
+
+Module Contents
+---------------
+
+.. py:function:: render_lambdoma_diamond_svg(order: int = 8) -> str
+
+   Render the :math:`8 \times 8` Diamond Lambdoma with projective *Tonwertstrahlen* rays.
+
+   Plots every node :math:`(p, q)` at its exact diamond coordinate :math:`(p - q, p + q)`
+   anchored at origin :math:`(0, 0)`, draws the projective pencil of constant-ratio rays
+   from :math:`(0, 0)`, highlights the *Dur* (:math:`p > q`) and *Moll* (:math:`p < q`)
+   wings, and color-codes nodes by exact prime limit (2-, 3-, 5-, and 7-limit).
+
+   :param order: Lattice order :math:`N` (default ``8``).
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_dur_moll_duality_svg() -> str
+
+   Render the *Dur*/*Moll* projective involution and monochord harmonic conjugate figure.
+
+   Left panel maps the exact reciprocal involution :math:`\iota(p/q) = q/p` exchanging the
+   overtone Major (*Dur*) triad :math:`4:5:6` (:math:`1, 5/4, 3/2`) and undertone Minor
+   (*Moll*) triad :math:`15:12:10` (:math:`1, 6/5, 3/2`) across unison :math:`1/1`.
+   Right panel displays the monochord transversal :math:`p + q = 12` cutting the four
+   harmonic rays :math:`(1, 2; 4/3, 0)` with exact Staudt cross-ratio :math:`-1`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_teilungskanon_svg(max_n: int = 6) -> str
+
+   Render Villard de Honnecourt's straightedge *Teilungskanon* via ``geometor.explorer.render``.
+
+   Builds the zero-circle :class:`geometor.model.Model` via
+   :func:`~geometor.kayser.teilungskanon.build_teilungskanon_model` and delegates rendering
+   directly to :func:`geometor.explorer.render.render_model_svg` in Cartesian math space
+   (``data-coord-space="math"``) framed cleanly over the unit harmonic square.
+
+   :param max_n: Maximum reciprocal denominator :math:`n` (default ``6``).
+
+   :returns: Canonical Explorer 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_ektypik_complication_svg(generation: int = 3) -> str
+
+   Render Goldschmidt's Law of Complication (:math:`N_0 \to N_3`) & crystal face spreads.
+
+   Left panel plots the Farey / Stern–Brocot mediant cascade
+   :math:`N_0 = \{0, \infty\} \to N_1 = \{0, 1, \infty\} \to
+   N_2 = \{0, 1/2, 1, 2, \infty\} \to N_3 = \{0, 1/3, 1/2, 2/3, 1, 3/2, 2, 3, \infty\}`
+   mapped via :math:`u(p, q) = \frac{p}{p + q} \in [0, 1]` with unimodular mediant arcs.
+   Right panel plots the 2D crystal-zone normal fan on the unit quadrant showing exact
+   Rational Trigonometry spreads :math:`s = p^2 / (p^2 + q^2)`.
+
+   :param generation: Complication order :math:`g` (default ``3``).
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: generate_all_figures(repo_root: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Generate and write all four calibrated ``.euclid-graphic`` catalog SVGs.
+
+   Does not touch ``docsrc/_static/medallion.svg``.
+
+   :param repo_root: Repository root directory (defaults to the parent of ``src/``).
+
+   :returns: List of written SVG file paths.
+
+

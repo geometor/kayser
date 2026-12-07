@@ -1,0 +1,219 @@
+src.geometor.kayser.lambdoma
+============================
+
+.. py:module:: src.geometor.kayser.lambdoma
+
+.. autoapi-nested-parse::
+
+   Exact symbolic Lambdoma rational lattice and projective *Tonwertstrahlen* rays.
+
+   Models the Pythagorean *Lambdoma* table recovered by Albert von Thimus (1868)
+   and systematized by Hans Kayser (1891-1964, DNB GND ``118721372``) in 100% exact
+   rational arithmetic over :math:`\mathbb{Q}^+`:
+
+   - Lattice entries :math:`L(p, q) = p / q \in \mathbb{Q}^+` anchored at origin
+     :math:`(0, 0)` for positive integers :math:`p, q \ge 1`.
+   - Projective pencil of constant-ratio *Tonwertstrahlen* (:math:`\mathbb{P}^1(\mathbb{Q}^+)`),
+     grouping all scaled multiples :math:`(k a, k b)` onto a single ray from :math:`(0, 0)`.
+   - Exact diamond embedding :math:`(p - q, p + q)` matching GEOMETOR Portrait Study 44,
+     placing the central unison spine :math:`p = q` along :math:`x = 0`, overtones (*Dur*,
+     :math:`p > q`) on :math:`x > 0`, and undertones (*Moll*, :math:`p < q`) on :math:`x < 0`.
+   - Exact prime-limit factorization (3-limit Pythagorean, 5-limit Ptolemaic/just,
+     7-limit septimal) and exact octave reduction into :math:`[1, 2)`.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kayser.lambdoma.LambdomaNode
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kayser.lambdoma.octave_reduce
+   src.geometor.kayser.lambdoma.prime_factorization_exponents
+   src.geometor.kayser.lambdoma.prime_limit
+   src.geometor.kayser.lambdoma.classify_prime_limit
+   src.geometor.kayser.lambdoma.lambdoma_diamond_coords
+   src.geometor.kayser.lambdoma.lambdoma_node
+   src.geometor.kayser.lambdoma.lambdoma_lattice
+   src.geometor.kayser.lambdoma.tonwertstrahlen
+   src.geometor.kayser.lambdoma.verify_ray_collinearity
+   src.geometor.kayser.lambdoma.lambdoma_ratio_count
+
+
+Module Contents
+---------------
+
+.. py:class:: LambdomaNode
+
+   Exact symbolic node :math:`(p, q)` in the Pythagorean Lambdoma lattice.
+
+
+   .. py:attribute:: p
+      :type:  int
+
+
+   .. py:attribute:: q
+      :type:  int
+
+
+   .. py:attribute:: ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: reduced_pair
+      :type:  tuple[int, int]
+
+
+   .. py:attribute:: ray_scale
+      :type:  int
+
+
+   .. py:attribute:: diamond_coords
+      :type:  tuple[sympy.Integer, sympy.Integer]
+
+
+   .. py:attribute:: octave_reduced
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: octave_shift
+      :type:  int
+
+
+   .. py:attribute:: prime_limit
+      :type:  int
+
+
+   .. py:attribute:: prime_exponents
+      :type:  tuple[tuple[int, int], ...]
+
+
+   .. py:attribute:: limit_class
+      :type:  str
+
+
+.. py:function:: octave_reduce(ratio: sympy.Rational | sympy.Integer | int) -> tuple[sympy.Rational, int]
+
+   Reduce a positive rational ratio into the fundamental octave :math:`[1, 2)`.
+
+   :param ratio: Exact positive integer or :class:`sympy.Rational`.
+
+   :returns: Tuple ``(reduced, octave_shift)`` such that ``reduced`` lies in :math:`[1, 2)`
+             and ``ratio == sp.Rational(2) ** octave_shift * reduced``.
+
+   :raises TypeError: If ``ratio`` is a float or non-rational object.
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: prime_factorization_exponents(ratio: sympy.Rational | sympy.Integer | int) -> dict[int, int]
+
+   Compute exact prime factorization exponents for a positive rational ratio.
+
+   :param ratio: Exact positive integer or :class:`sympy.Rational`.
+
+   :returns: Sorted dictionary mapping each prime factor ``p`` to its signed integer exponent
+             (positive for numerator factors, negative for denominator factors).
+
+
+.. py:function:: prime_limit(ratio: sympy.Rational | sympy.Integer | int) -> int
+
+   Return the exact prime limit (largest prime factor) of a positive rational ratio.
+
+   :param ratio: Exact positive integer or :class:`sympy.Rational`.
+
+   :returns: Largest prime dividing the reduced numerator or denominator, or ``1`` for ``1/1``.
+
+
+.. py:function:: classify_prime_limit(limit: int) -> str
+
+   Classify an integer prime limit into its canonical harmonic tuning family.
+
+   :param limit: Prime limit integer (``1``, ``2``, ``3``, ``5``, ``7``, ...).
+
+   :returns: Human-readable harmonic limit label.
+
+
+.. py:function:: lambdoma_diamond_coords(p: int, q: int) -> tuple[sympy.Integer, sympy.Integer]
+
+   Compute the exact diamond embedding :math:`(p - q, p + q)` of lattice node ``(p, q)``.
+
+   Matches GEOMETOR Portrait Study 44: the anchor origin sits at :math:`(0, 0)`,
+   the unison spine :math:`p = q` runs down :math:`x = 0`, overtones (:math:`p > q`)
+   occupy the positive right wing, and undertones (:math:`p < q`) occupy the left wing.
+
+   :param p: Positive overtone numerator (:math:`p \ge 1`).
+   :param q: Positive undertone denominator (:math:`q \ge 1`).
+
+   :returns: Exact tuple ``(sp.Integer(p - q), sp.Integer(p + q))``.
+
+   :raises ValueError: If ``p < 1`` or ``q < 1``.
+
+
+.. py:function:: lambdoma_node(p: int, q: int) -> LambdomaNode
+
+   Construct a verified exact :class:`LambdomaNode` at integer indices ``(p, q)``.
+
+   :param p: Positive overtone numerator index (:math:`p \ge 1`).
+   :param q: Positive undertone denominator index (:math:`q \ge 1`).
+
+   :returns: Fully populated :class:`LambdomaNode` with exact symbolic invariants.
+
+
+.. py:function:: lambdoma_lattice(order: int = 8) -> list[list[LambdomaNode]]
+
+   Construct the exact :math:`N \times N` Lambdoma lattice for :math:`1 \le p, q \le N`.
+
+   Rows are indexed by undertone denominator ``q`` (``1..order``) and columns by
+   overtone numerator ``p`` (``1..order``), so ``grid[q - 1][p - 1].ratio == p / q``.
+
+   :param order: Lattice order :math:`N \ge 1` (default ``8``).
+
+   :returns: Nested list ``grid[q - 1][p - 1]`` of :class:`LambdomaNode` instances.
+
+
+.. py:function:: tonwertstrahlen(order: int = 8) -> dict[sympy.Rational, list[LambdomaNode]]
+
+   Partition the :math:`N \times N` Lambdoma into projective *Tonwertstrahlen* rays.
+
+   Each key is a distinct ratio :math:`a / b \in \mathbb{P}^1(\mathbb{Q}^+)` (ordered
+   strictly ascending), mapping to all lattice nodes :math:`(k a, k b)` with
+   :math:`1 \le k a, k b \le N`, sorted by ray depth :math:`k`.
+
+   :param order: Lattice order :math:`N \ge 1` (default ``8``).
+
+   :returns: Ordered dictionary mapping each reduced :class:`sympy.Rational` ray value to
+             its collinear :class:`LambdomaNode` sequence from the anchor :math:`(0, 0)`.
+
+
+.. py:function:: verify_ray_collinearity(nodes: collections.abc.Sequence[LambdomaNode]) -> bool
+
+   Verify symbolically that all ``nodes`` lie on one projective ray from :math:`(0, 0)`.
+
+   Checks both Cartesian :math:`(p, q)` collinearity and diamond :math:`(p - q, p + q)`
+   collinearity with the origin :math:`(0, 0)` via exact zero cross-products.
+
+   :param nodes: Non-empty sequence of :class:`LambdomaNode` instances.
+
+   :returns: ``True`` if and only if every node lies on the exact same ray through ``(0, 0)``.
+
+
+.. py:function:: lambdoma_ratio_count(order: int) -> int
+
+   Compute the exact number of distinct projective rays in an :math:`N \times N` Lambdoma.
+
+   Proves the exact Euler-totient identity
+   :math:`|\mathbb{P}^1_N| = 1 + 2 \sum_{k=2}^{N} \varphi(k)`.
+
+   :param order: Positive lattice order :math:`N \ge 1`.
+
+   :returns: Exact integer count of distinct *Tonwertstrahlen* rays.
+
+

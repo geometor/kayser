@@ -1,0 +1,467 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projective Dur/Moll Reciprocal Duality &amp; Harmonic Conjugates — Harmonik and The Lambdoma • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/kayser/catalog/02_dur_moll_duality/" />
+  <meta name="description" content="The projective involution \iota(p / q) = q / p acts on the Diamond Lambdoma as mirror reflection (x, y) \mapsto (-x, y), exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Projective Dur/Moll Reciprocal Duality &amp; Harmonic Conjugates — Harmonik and The Lambdoma • GEOMETOR" />
+  <meta property="og:description" content="The projective involution \iota(p / q) = q / p acts on the Diamond Lambdoma as mirror reflection (x, y) \mapsto (-x, y), exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with…" />
+  <meta property="og:url" content="https://geometor.github.io/kayser/catalog/02_dur_moll_duality/" />
+  <meta property="og:image" content="https://geometor.github.io/kayser/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Harmonik and The Lambdoma — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projective Dur/Moll Reciprocal Duality &amp; Harmonic Conjugates — Harmonik and The Lambdoma • GEOMETOR" />
+  <meta name="twitter:description" content="The projective involution \iota(p / q) = q / p acts on the Diamond Lambdoma as mirror reflection (x, y) \mapsto (-x, y), exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with…" />
+  <meta name="twitter:image" content="https://geometor.github.io/kayser/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Harmonik and The Lambdoma — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=53e6dcd8" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR kayser"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">kayser</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Harmonik and The Lambdoma</a>
+        </li>
+        <li>
+          <a href="../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../modules/index.html"  >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="catalog/02_dur_moll_duality/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Harmonik and The Lambdoma</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">II. Dur/Moll Duality</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../01_lambdoma_lattice/index.html" title="The Pythagorean Lambdoma Lattice and Projective Tonwertstrahlen">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../03_teilungskanon/index.html" title="Villard de Honnecourt’s Straightedge Teilungskanon"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="projective-dur-moll-reciprocal-duality-harmonic-conjugates">
+        <span id="kayser-02"></span><h1>Projective <em>Dur</em>/<em>Moll</em> Reciprocal Duality &amp; Harmonic Conjugates<a class="headerlink" href="#projective-dur-moll-reciprocal-duality-harmonic-conjugates" title="Link to this heading">¶</a></h1>
+        <div class="enunciation">The projective involution <span class="math notranslate nohighlight">\(\iota(p / q) = q / p\)</span> acts on the Diamond Lambdoma
+        as mirror reflection <span class="math notranslate nohighlight">\((x, y) \mapsto (-x, y)\)</span>, exchanging the overtone Major
+        (<em>Dur</em>) triad <span class="math notranslate nohighlight">\(4 : 5 : 6\)</span> (<span class="math notranslate nohighlight">\(1, 5/4, 3/2\)</span>) with the reciprocal undertone
+        Minor (<em>Moll</em>) triad <span class="math notranslate nohighlight">\(1/4 : 1/5 : 1/6 = 15 : 12 : 10\)</span> (<span class="math notranslate nohighlight">\(1, 6/5, 3/2\)</span>).
+        On any monochord transversal cutting the Lambdoma ray pencil from <span class="math notranslate nohighlight">\((0, 0)\)</span>,
+        the octave endpoints and harmonic mean satisfy Staudt’s exact projective harmonic
+        cross-ratio <span class="math notranslate nohighlight">\((A, B; C, D) = -1\)</span>.</div>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg kayser-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" data-graphic-id="kayser-dur-moll-duality" data-svg-scope="s-82dcbba1">
+          <style>
+            svg[data-svg-scope="s-82dcbba1"] { --geom-canvas-bg: transparent; --geom-muted: #94a3b8; --geom-grid: rgba(148, 163, 184, 0.22); --geom-axis: #94a3b8; --geom-rose: #fb7185; --geom-rose-bg: rgba(251, 113, 133, 0.14); --geom-panel-stroke: rgba(148, 163, 184, 0.28); --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; font-family: var(--geom-font-sans) }
+            body.light-mode svg[data-svg-scope="s-82dcbba1"], [data-theme="light"] svg[data-svg-scope="s-82dcbba1"] { --geom-muted: #52525b; --geom-grid: rgba(82, 82, 91, 0.18); --geom-axis: #52525b; --geom-rose: #be123c; --geom-rose-bg: rgba(190, 18, 60, 0.12); --geom-panel-stroke: rgba(82, 82, 91, 0.24) }
+            svg[data-svg-scope="s-82dcbba1"] body.light-mode .kayser-diagram, svg[data-svg-scope="s-82dcbba1"] [data-theme="light"] .kayser-diagram, svg[data-svg-scope="s-82dcbba1"] [data-geom-theme="light"] .kayser-diagram { --geom-fg: #18181b; --geom-muted: #52525b; --geom-grid: rgba(82, 82, 91, 0.18); --geom-axis: #52525b; --geom-accent: #b07f10; --geom-accent-bg: rgba(176, 127, 16, 0.14); --geom-assert: #15803d; --geom-assert-bg: rgba(21, 128, 61, 0.12); --geom-coincide: #0284c7; --geom-coincide-bg: rgba(2, 132, 199, 0.12); --geom-rose: #be123c; --geom-rose-bg: rgba(190, 18, 60, 0.12); --geom-panel-stroke: rgba(82, 82, 91, 0.24); --geom-point-stroke: #ffffff }
+            svg[data-svg-scope="s-82dcbba1"] .title { fill: var(--geom-fg); font-size: 14.5px; font-weight: 700 }
+            svg[data-svg-scope="s-82dcbba1"] .subtitle { fill: var(--geom-muted); font-size: 11px }
+            svg[data-svg-scope="s-82dcbba1"] .tick-label { fill: var(--geom-muted); font-family: var(--geom-font-mono); font-size: 10px }
+            svg[data-svg-scope="s-82dcbba1"] .node-label { fill: var(--geom-fg); font-family: var(--geom-font-mono); font-size: 9.5px; font-weight: 600 }
+            svg[data-svg-scope="s-82dcbba1"] .note-label { fill: var(--geom-fg); font-family: var(--geom-font-mono); font-size: 11px; font-weight: 600 }
+            svg[data-svg-scope="s-82dcbba1"] .gold-label { fill: var(--geom-accent); font-family: var(--geom-font-mono); font-size: 10.5px; font-weight: 700 }
+            svg[data-svg-scope="s-82dcbba1"] .green-label { fill: var(--geom-assert); font-family: var(--geom-font-mono); font-size: 10.5px; font-weight: 700 }
+            svg[data-svg-scope="s-82dcbba1"] .cyan-label { fill: var(--geom-coincide); font-family: var(--geom-font-mono); font-size: 10.5px; font-weight: 700 }
+            svg[data-svg-scope="s-82dcbba1"] .rose-label { fill: var(--geom-rose); font-family: var(--geom-font-mono); font-size: 10.5px; font-weight: 700 }
+          </style>
+          <defs/>
+          <g data-layer="graphics" id="graphics">
+            <rect x="42" y="64" width="386" height="310" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1"/>
+            <rect x="456" y="64" width="382" height="310" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1"/>
+            <rect x="235" y="142" width="88.91" height="36" rx="4" fill="var(--geom-accent-bg)" stroke="var(--geom-accent)" stroke-width="1.2"/>
+            <rect x="146.09" y="282" width="88.91" height="36" rx="4" fill="var(--geom-coincide-bg)" stroke="var(--geom-coincide)" stroke-width="1.2"/>
+          </g>
+          <g data-layer="highlights" id="highlights">
+            <line x1="235" y1="82" x2="235" y2="356" stroke="var(--geom-accent)" stroke-width="1.6" stroke-dasharray="5 4"/>
+            <line x1="506.75" y1="288" x2="770.75" y2="288" stroke="var(--geom-assert)" stroke-width="5.0" opacity="0.28"/>
+          </g>
+          <g data-layer="elements" id="elements">
+            <line x1="83" y1="230" x2="387" y2="230" stroke="var(--geom-axis)" stroke-width="1.4"/>
+            <path d="M 283.93 178 C 283.93 230 186.07 230 186.07 282" fill="none" stroke="var(--geom-assert)" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <path d="M 323.91 178 C 323.91 242 146.09 218 146.09 282" fill="none" stroke="var(--geom-rose)" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <line x1="474" y1="288" x2="820" y2="288" stroke="var(--geom-fg)" stroke-width="2.0"/>
+            <line x1="647" y1="110" x2="704.75" y2="288" stroke="var(--geom-accent)" stroke-width="2.0"/>
+            <line x1="647" y1="110" x2="770.75" y2="288" stroke="var(--geom-coincide)" stroke-width="2.0"/>
+            <line x1="647" y1="110" x2="733.04" y2="288" stroke="var(--geom-assert)" stroke-width="2.0"/>
+            <line x1="647" y1="110" x2="506.75" y2="288" stroke="var(--geom-rose)" stroke-width="2.0"/>
+          </g>
+          <g data-layer="points" id="points">
+            <circle cx="83" cy="230" r="3.6" fill="var(--geom-muted)" stroke="var(--geom-point-stroke)" stroke-width="1.4"/>
+            <circle cx="387" cy="230" r="3.6" fill="var(--geom-muted)" stroke="var(--geom-point-stroke)" stroke-width="1.4"/>
+            <circle cx="235" cy="230" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="647" cy="110" r="5.2" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.7"/>
+            <circle cx="235" cy="160" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="283.93" cy="160" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="323.91" cy="160" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="235" cy="300" r="5.0" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="186.07" cy="300" r="5.0" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="146.09" cy="300" r="5.0" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="704.75" cy="288" r="5.2" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="770.75" cy="288" r="5.2" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="733.04" cy="288" r="5.2" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="506.75" cy="288" r="5.2" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+          </g>
+          <g data-layer="labels" id="labels">
+            <text x="42" y="30" class="title">Projective Involution ι(p/q) = q/p : Dur ↔ Moll</text>
+            <text x="42" y="48" class="subtitle">Major 4:5:6 (1, 5/4, 3/2) ↔ Minor 15:12:10 (1, 6/5, 3/2)</text>
+            <text x="456" y="30" class="title">Monochord Transversal &amp; Harmonic Range</text>
+            <text x="456" y="48" class="subtitle">p + q = 12 cuts rays (1, 2; 4/3, 0) · cross-ratio (A, B; C, D) = −1</text>
+            <text x="235" y="134" text-anchor="middle" class="gold-label">1/1</text>
+            <text x="283.93" y="134" text-anchor="middle" class="gold-label">5/4</text>
+            <text x="323.91" y="134" text-anchor="middle" class="gold-label">3/2</text>
+            <text x="259.47" y="164" text-anchor="middle" class="tick-label">×5/4</text>
+            <text x="303.92" y="164" text-anchor="middle" class="tick-label">×6/5</text>
+            <text x="60" y="164" class="gold-label">DUR (4:5:6)</text>
+            <text x="146.09" y="332" text-anchor="middle" class="cyan-label">2/3</text>
+            <text x="186.07" y="332" text-anchor="middle" class="cyan-label">4/5</text>
+            <text x="235" y="332" text-anchor="middle" class="cyan-label">1/1</text>
+            <text x="166.08" y="304" text-anchor="middle" class="tick-label">×6/5</text>
+            <text x="210.53" y="304" text-anchor="middle" class="tick-label">×5/4</text>
+            <text x="412" y="304" text-anchor="end" class="cyan-label">MOLL (1/4:1/5:1/6)</text>
+            <text x="83" y="220" text-anchor="middle" class="tick-label">1/2</text>
+            <text x="387" y="220" text-anchor="middle" class="tick-label">2/1</text>
+            <text x="247" y="222" class="gold-label">Mirror Axis 1/1</text>
+            <text x="235" y="360" text-anchor="middle" class="note-label">Log-Frequency Mirror: ι(r) = 1/r · ι² = id</text>
+            <text x="647" y="96" text-anchor="middle" class="gold-label">Lambdoma Pole O(0, 0)</text>
+            <text x="506.75" y="308" text-anchor="middle" class="rose-label">D: r=0</text>
+            <text x="704.75" y="308" text-anchor="middle" class="gold-label">A: r=1</text>
+            <text x="733.04" y="324" text-anchor="middle" class="green-label">C: r=4/3 (M_H)</text>
+            <text x="770.75" y="308" text-anchor="middle" class="cyan-label">B: r=2</text>
+            <text x="647" y="350" text-anchor="middle" class="green-label">(A, B; C, D) = (1, 2; 4/3, 0) = −1</text>
+            <text x="647" y="360" text-anchor="middle" class="note-label">Nicomachus 6 : 8 :: 9 : 12 · M_A · M_H = a b</text>
+          </g>
+        </svg>
+        </figure>
+        <section class="level-2" id="catalog-provenance">
+        <h2>Catalog Provenance<a class="headerlink" href="#catalog-provenance" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 26.0%" />
+        <col style="width: 74.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p><strong>Catalog ID</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">KAYSER-02</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Classical &amp; Projective Lineage</strong></p></td>
+        <td><p><a class="reference internal" href="../../bibliography.html#cite-nicomachus-intro"><span class="std std-ref">[nicomachus:intro] Introductio Arithmetica (Public Domain)</span></a> (Book II.28–29), <a class="reference internal" href="../../persons.html#person-staudt"><span class="std std-ref">Karl Georg Christian von Staudt</span></a> (1847), <a class="reference internal" href="../../persons.html#person-klein"><span class="std std-ref">Felix Christian Klein</span></a>, &amp; <a class="reference internal" href="../../persons.html#person-kayser"><span class="std std-ref">Hans Kayser (GND 118721372)</span></a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>Algebraic Field</strong></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\mathbb{Q}\)</span> (exact rational projective invariants; zero floating-point atoms)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Exact SymPy Validators</strong></p></td>
+        <td><p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.duality.prove_dur_moll_duality()</span></code>,
+        <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.duality.compute_harmonic_means()</span></code>,
+        <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.kayser.duality.verify_transversal_invariance()</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>GEOMETOR Concordance</strong></p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/nicomachus/">geometor/nicomachus</a>,
+        <a class="reference external" href="https://geometor.github.io/staudt/">geometor/staudt</a>,
+        <a class="reference external" href="https://geometor.github.io/klein/">geometor/klein</a></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="the-projective-involution-iota-p-q-q-p">
+        <h2>The Projective Involution <span class="math notranslate nohighlight">\(\iota(p/q) = q/p\)</span><a class="headerlink" href="#the-projective-involution-iota-p-q-q-p" title="Link to this heading">¶</a></h2>
+        <p>On the positive projective line <span class="math notranslate nohighlight">\(\mathbb{P}^1(\mathbb{Q}^+)\)</span>, define the order-two
+        involution</p>
+        <div class="math notranslate nohighlight">
+        \[\iota : \frac{p}{q} \longmapsto \frac{q}{p},
+        \qquad
+        \iota \circ \iota = \mathrm{id},
+        \qquad
+        r \cdot \iota(r) = 1.\]</div>
+        <p>In homogeneous coordinates <span class="math notranslate nohighlight">\([p : q]\)</span>, <span class="math notranslate nohighlight">\(\iota\)</span> is represented by the involutory
+        matrix <span class="math notranslate nohighlight">\(\begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix} \in PGL(2, \mathbb{Q})\)</span>. Under
+        the diamond embedding <span class="math notranslate nohighlight">\((x, y) = (p - q,\; p + q)\)</span> of <a class="reference internal" href="../01_lambdoma_lattice/index.html#kayser-01"><span class="std std-ref">The Pythagorean Lambdoma Lattice and Projective Tonwertstrahlen</span></a>, swapping
+        <span class="math notranslate nohighlight">\(p \leftrightarrow q\)</span> sends <span class="math notranslate nohighlight">\((x, y) \mapsto (-x, y)\)</span>, an exact mirror reflection
+        across the unison spine <span class="math notranslate nohighlight">\(x = 0\)</span>.</p>
+        <p>Applying <span class="math notranslate nohighlight">\(\iota\)</span> to the acoustic <strong>overtone Major (*Dur*) triad</strong> <span class="math notranslate nohighlight">\(4 : 5 : 6\)</span>
+        yields exact <a class="term-ref glossary-term" id="occ-term-dur-moll-polarity-1" href="../../glossary.html#term-dur-moll-polarity" data-term="dur-moll-polarity" title="Glossary: The exact projective reciprocal involution \iota(p / q) = q / p exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with the…">Dur / Moll Polarity</a>:</p>
+        <ol class="arabic">
+        <li><p><strong>Overtone Major (*Dur*)</strong>: Dividing <span class="math notranslate nohighlight">\((4, 5, 6)\)</span> by its root <span class="math notranslate nohighlight">\(4\)</span> gives
+        <span class="math notranslate nohighlight">\(\bigl(1,\; \tfrac{5}{4},\; \tfrac{3}{2}\bigr)\)</span>, ascending by a just major third
+        (<span class="math notranslate nohighlight">\(\times \tfrac{5}{4}\)</span>) followed by a just minor third (<span class="math notranslate nohighlight">\(\times \tfrac{6}{5}\)</span>).</p></li>
+        <li><p><strong>Undertone Minor (*Moll*)</strong>: Taking exact reciprocals produces
+        <span class="math notranslate nohighlight">\(\tfrac{1}{4} : \tfrac{1}{5} : \tfrac{1}{6}\)</span>. Clearing denominators by
+        <span class="math notranslate nohighlight">\(\operatorname{lcm}(4, 5, 6) = 60\)</span> yields the primitive descending integers
+        <span class="math notranslate nohighlight">\(15 : 12 : 10\)</span>. Ordering ascending (<span class="math notranslate nohighlight">\(10 : 12 : 15\)</span>) and normalizing by the
+        root <span class="math notranslate nohighlight">\(10\)</span> gives</p>
+        <div class="math notranslate nohighlight">
+        \[\left(\frac{10}{10},\; \frac{12}{10},\; \frac{15}{10}\right)
+        = \left(1,\; \frac{6}{5},\; \frac{3}{2}\right),\]</div>
+        <p>ascending by a just minor third (<span class="math notranslate nohighlight">\(\times \tfrac{6}{5}\)</span>) followed by a just major
+        third (<span class="math notranslate nohighlight">\(\times \tfrac{5}{4}\)</span>)—the exact mirror order of intervals.</p>
+        </li>
+        <li><p><strong>Octave Mirror Equivalence</strong>: Directly applying <span class="math notranslate nohighlight">\(\iota\)</span> to
+        <span class="math notranslate nohighlight">\(\bigl(1, \tfrac{5}{4}, \tfrac{3}{2}\bigr)\)</span> produces <span class="math notranslate nohighlight">\(\bigl(1, \tfrac{4}{5}, \tfrac{2}{3}\bigr)\)</span>,
+        whose octave-normalized pitches <span class="math notranslate nohighlight">\(\bigl\{\tfrac{4}{3}, \tfrac{8}{5}, 2\bigr\}\)</span>
+        transpose down by the fourth factor <span class="math notranslate nohighlight">\(\tfrac{3}{4}\)</span> identically onto
+        <span class="math notranslate nohighlight">\(\bigl\{1, \tfrac{6}{5}, \tfrac{3}{2}\bigr\}\)</span>.</p></li>
+        </ol>
+        </section>
+        <section class="level-2" id="monochord-transversals-staudt-harmonic-conjugates">
+        <h2>Monochord Transversals &amp; Staudt Harmonic Conjugates<a class="headerlink" href="#monochord-transversals-staudt-harmonic-conjugates" title="Link to this heading">¶</a></h2>
+        <p>Given positive endpoints <span class="math notranslate nohighlight">\(a &lt; b\)</span>, the Pythagorean arithmetic and harmonic means are</p>
+        <div class="math notranslate nohighlight">
+        \[M_A = \frac{a + b}{2},
+        \qquad
+        M_H = \frac{2 a b}{a + b},
+        \qquad
+        M_A \cdot M_H = a b = M_G^2.\]</div>
+        <p>For the octave <span class="math notranslate nohighlight">\(a = 1, b = 2\)</span> (or <a class="reference internal" href="../../persons.html#person-nicomachus"><span class="std std-ref">Nicomachus of Gerasa</span></a>’s <em>Perfect Musical
+        Proportion</em> <span class="math notranslate nohighlight">\(6 : 8 :: 9 : 12\)</span>), <span class="math notranslate nohighlight">\(M_A = \tfrac{3}{2}\)</span> (fifth) and
+        <span class="math notranslate nohighlight">\(M_H = \tfrac{4}{3}\)</span> (fourth). Computing the projective cross-ratio of
+        <span class="math notranslate nohighlight">\((a, b; M_H, 0)\)</span> on the monochord line yields</p>
+        <div class="math notranslate nohighlight">
+        \[(a, b;\; M_H, 0)
+        = \frac{(M_H - a)(0 - b)}{(M_H - b)(0 - a)}
+        = \frac{\dfrac{a(b - a)}{a + b}(-b)}{\dfrac{b(a - b)}{a + b}(-a)}
+        = -1,\]</div>
+        <p>proving that <span class="math notranslate nohighlight">\((1, 2; \tfrac{4}{3}, 0)\)</span> is an exact <a class="term-ref glossary-term" id="occ-term-harmonic-conjugate-1" href="../../glossary.html#term-harmonic-conjugate" data-term="harmonic-conjugate" title="Glossary: The exact projective reciprocal involution \iota(p / q) = q / p exchanging the overtone Major (Dur) triad 4 : 5 : 6 (1, 5/4, 3/2) with the…">Harmonic Conjugate</a> range.
+        Moreover, intersecting any four Lambdoma rays <span class="math notranslate nohighlight">\(r_1, r_2, r_3, r_4\)</span> from <span class="math notranslate nohighlight">\((0, 0)\)</span>
+        with a horizontal diamond transversal <span class="math notranslate nohighlight">\(p + q = S\)</span> gives points
+        <span class="math notranslate nohighlight">\(P(r_i) = \bigl(S \frac{r_i - 1}{r_i + 1},\; S\bigr)\)</span>. Because
+        <span class="math notranslate nohighlight">\(r \mapsto \frac{r - 1}{r + 1}\)</span> is a Möbius transformation, the cross-ratio along
+        every monochord transversal remains identically <span class="math notranslate nohighlight">\(-1\)</span> for all <span class="math notranslate nohighlight">\(S &gt; 0\)</span>.</p>
+        </section>
+        <section class="level-2" id="machine-verified-exact-symbolic-invariants">
+        <h2>Machine-Verified Exact Symbolic Invariants<a class="headerlink" href="#machine-verified-exact-symbolic-invariants" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 40.0%" />
+        <col style="width: 60.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Invariant</p></th>
+        <th class="head"><p>Exact Symbolic Value (<code class="docutils literal notranslate"><span class="pre">geometor.kayser.duality</span></code>)</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p>Major (<em>Dur</em>) triad &amp; steps</p></td>
+        <td><p><span class="math notranslate nohighlight">\(4:5:6 \iff (1, 5/4, 3/2)\)</span> · steps <span class="math notranslate nohighlight">\((5/4,\; 6/5)\)</span></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Minor (<em>Moll</em>) reciprocal &amp; steps</p></td>
+        <td><p><span class="math notranslate nohighlight">\(1/4:1/5:1/6 = 15:12:10 \iff (1, 6/5, 3/2)\)</span> · steps <span class="math notranslate nohighlight">\((6/5,\; 5/4)\)</span></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Octave means (<span class="math notranslate nohighlight">\(a = 1, b = 2\)</span>)</p></td>
+        <td><p><span class="math notranslate nohighlight">\(M_A = 3/2\)</span>, <span class="math notranslate nohighlight">\(M_H = 4/3\)</span>, <span class="math notranslate nohighlight">\(M_A \cdot M_H = 2 = a b\)</span></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Nicomachus proportion (<span class="math notranslate nohighlight">\(a = 6, b = 12\)</span>)</p></td>
+        <td><p><span class="math notranslate nohighlight">\(M_A = 9\)</span>, <span class="math notranslate nohighlight">\(M_H = 8\)</span>, <span class="math notranslate nohighlight">\(M_A \cdot M_H = 72\)</span></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Monochord cross-ratio <span class="math notranslate nohighlight">\((1, 2; 4/3, 0)\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(-1\)</span> (verified via <code class="docutils literal notranslate"><span class="pre">geometor.model.invariants.is_harmonic</span></code>)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Diamond transversal <span class="math notranslate nohighlight">\(p + q = 12\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(P(1)=(0,12),\, P(2)=(4,12),\, P(4/3)=(\tfrac{12}{7},12),\, P(0)=(-12,12)\)</span> · cross-ratio <span class="math notranslate nohighlight">\(-1\)</span></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../01_lambdoma_lattice/index.html" title="The Pythagorean Lambdoma Lattice and Projective Tonwertstrahlen">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Harmonik and The Lambdoma</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../03_teilungskanon/index.html" title="Villard de Honnecourt’s Straightedge Teilungskanon"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Harmonik and The Lambdoma</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.341-000000/index.html">Complete kayser Exact Symbolic Harmonics Catalog Lab</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/lambdoma.html">lambdoma</a></li>
+        <li><a href="../../tags/straightedge.html">straightedge</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/catalog.html">catalog</a></li>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/kayser" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/kayser/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/lambdoma_audio.js?v=f4dddbcd"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>
