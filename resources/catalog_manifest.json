@@ -1,0 +1,92 @@
+{
+  "catalog": "kayser",
+  "title": "Harmonik and The Lambdoma",
+  "author": "Hans Kayser (1891–1964, DNB GND 118721372)",
+  "copyright_policy": "100% original mathematical synthesis, exact SymPy proofs, straightedge geometor.model constructions, and public-domain 19th-century archival pointers (Thimus 1868/1876, Goldschmidt 1901). Zero verbatim copyrighted text or scanned plates from Hans Kayser (1926–1974; Swiss/EU through Dec 31, 2034; US URAA through 2028–2054) or Robert Lilienfeld's English Akróasis (1970; through 2065).",
+  "entries": [
+    {
+      "id": "KAYSER-01",
+      "slug": "01_lambdoma_lattice",
+      "chapter": "I",
+      "title": "The Pythagorean Lambdoma Lattice and Projective Tonwertstrahlen",
+      "source_locus": "Albert von Thimus (1868, bsb10527783) & Hans Kayser Harmonik (GND 118721372)",
+      "field": "Q",
+      "validator": "geometor.kayser.lambdoma.tonwertstrahlen",
+      "figure": "kayser_lambdoma_diamond.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-02",
+      "slug": "02_dur_moll_duality",
+      "chapter": "II",
+      "title": "Projective Dur/Moll Reciprocal Duality and Harmonic Conjugates",
+      "source_locus": "Nicomachus Introductio II.28–29, Staudt Projective Geometry, & Kayser Polarity",
+      "field": "Q",
+      "validator": "geometor.kayser.duality.prove_dur_moll_duality",
+      "figure": "kayser_dur_moll_duality.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-03",
+      "slug": "03_teilungskanon",
+      "chapter": "III",
+      "title": "Villard de Honnecourt's Straightedge Teilungskanon",
+      "source_locus": "Villard de Honnecourt Portfolio (ca. 1230) & Kayser Teilungs-Kanon (1946)",
+      "field": "Q",
+      "validator": "geometor.kayser.teilungskanon.verify_teilungskanon_invariants",
+      "figure": "kayser_teilungskanon.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-04",
+      "slug": "04_goldschmidt_ektypik",
+      "chapter": "IV",
+      "title": "Goldschmidt's Law of Complication (Ektypik) and Crystal Spreads",
+      "source_locus": "Victor Goldschmidt (1901, PD) Über Harmonie und Complication & Kayser Ektypik",
+      "field": "Q",
+      "validator": "geometor.kayser.ektypik.verify_complication_series",
+      "figure": "kayser_ektypik_complication.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-05",
+      "slug": "05_harmonia_plantarum",
+      "chapter": "V",
+      "title": "Harmonia Plantarum: Fibonacci Lambdoma Convergents and Floral Spreads",
+      "source_locus": "Botanical Phyllotaxis & Kayser Harmonia Plantarum (1943) — Exact Q(phi) Synthesis",
+      "field": "Q(phi)",
+      "validator": "geometor.kayser.plantarum.verify_pentagonal_third_identity",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-06",
+      "slug": "06_paestum_proportions",
+      "chapter": "VI",
+      "title": "The Doric Temples at Paestum: Exact Architectural Harmonic Ratios",
+      "source_locus": "Poseidonia Doric Temples (Hera I, Athena, Hera II) & Kayser Paestum (1958)",
+      "field": "Q",
+      "validator": "geometor.kayser.paestum.verify_paestum_ratios",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-07",
+      "slug": "07_just_intonation_studio",
+      "chapter": "VII",
+      "title": "Exact Just-Intonation Tuning Engine and Interactive Web Audio Lambdoma Studio",
+      "source_locus": "Exact Scala (.scl), Multi-Channel MIDI SMF0, 16-bit PCM WAV & Web Audio Studio",
+      "field": "Q",
+      "validator": "geometor.kayser.audio.export_scala_scl",
+      "status": "verified"
+    },
+    {
+      "id": "KAYSER-08",
+      "slug": "08_thimus_and_archival_lineage",
+      "chapter": "VIII",
+      "title": "Albert von Thimus (1868/1876), Homonym Disambiguation & Archival Lineage",
+      "source_locus": "BSB MDZ bsb10527783 / bsb11761512, DNB GND 118721372 & SLA-Kayser (Bern)",
+      "field": "Q",
+      "validator": "geometor.kayser.lambdoma.lambdoma_ratio_count",
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "catalog": "kayser",
+  "sister_repositories": [
+    "nicomachus",
+    "staudt",
+    "klein",
+    "kepler",
+    "trees",
+    "wildberger",
+    "phyllotaxis",
+    "divine",
+    "thompson",
+    "turing",
+    "haeckel",
+    "hambidge",
+    "euclid",
+    "elements"
+  ],
+  "mappings": [
+    {
+      "entry_id": "KAYSER-01",
+      "topic": "Pythagorean Lambdoma lattice L(p, q) = p/q and projective Tonwertstrahlen",
+      "links": [
+        {
+          "repo": "nicomachus",
+          "relation": "Recovers the classical Pythagorean arithmetic table of superparticular and multiple ratios from Nicomachus of Gerasa's Introductio Arithmetica."
+        },
+        {
+          "repo": "kepler",
+          "relation": "Connects the 5-limit Ptolemaic Lambdoma spine (1/1, 5/4, 4/3, 3/2, 5/3, 2/1) to the regular-polygon consonance theory in Harmonices Mundi Book III."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-02",
+      "topic": "Projective Dur/Moll reciprocal involution and harmonic conjugate cross-ratio -1",
+      "links": [
+        {
+          "repo": "nicomachus",
+          "relation": "Formalizes the Perfect Musical Proportion 6 : 8 :: 9 : 12 (M_A = 9, M_H = 8, M_A * M_H = 72) as an exact harmonic range."
+        },
+        {
+          "repo": "staudt",
+          "relation": "Realizes reciprocal acoustic polarity and monochord transversals via Staudt's purely projective harmonic throw (A, B; C, D) = -1."
+        },
+        {
+          "repo": "klein",
+          "relation": "Frames iota(r) = 1/r and diamond mirror reflection (x, y) -> (-x, y) as an order-2 projective involution in PGL(2, Q)."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-03",
+      "topic": "Pure straightedge-only Teilungskanon generating exact reciprocals 1/2 .. 1/n",
+      "links": [
+        {
+          "repo": "staudt",
+          "relation": "Constructs the entire harmonic ladder 1/k strictly by line-line incidence without circles or metric measurement."
+        },
+        {
+          "repo": "elements",
+          "relation": "Complements Euclidean compass-and-straightedge segment division with a pure projective straightedge harmonic cascade."
+        },
+        {
+          "repo": "hambidge",
+          "relation": "Connects Gothic ad quadratum harmonic square subdivisions to classical rectangular proportional systems."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-04",
+      "topic": "Goldschmidt's Law of Complication (Ektypik) and crystal-face Rational Trigonometry spreads",
+      "links": [
+        {
+          "repo": "trees",
+          "relation": "Proves that Goldschmidt's normal complication generations N_0 -> N_3 are exact level-order slices of the Stern-Brocot and Farey mediant trees."
+        },
+        {
+          "repo": "wildberger",
+          "relation": "Replaces transcendental crystal goniometry with exact rational interfacial spreads s = (h1*k2 - h2*k1)^2 / [(h1^2+k1^2)(h2^2+k2^2)]."
+        },
+        {
+          "repo": "kepler",
+          "relation": "Extends Kepler's 1611 hexagonal snowflake and crystallographic polyhedral harmony (Strena / Harmonices Mundi) to rational crystal zones."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-05",
+      "topic": "Harmonia Plantarum: Fibonacci Lambdoma nodes (-F_{n+1}, L_{n+1}) and 3/5/6-fold floral spreads",
+      "links": [
+        {
+          "repo": "phyllotaxis",
+          "relation": "Embeds canonical botanical divergence fractions F_n / F_{n+2} -> phi^{-2} directly inside the diamond Lambdoma with Lucas vertical depth L_{n+1}."
+        },
+        {
+          "repo": "divine",
+          "relation": "Proves the pentagonal harmonic spread sum spread(pi/5) + spread(2*pi/5) = 5/4 over Q(phi)."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Connects harmonic botanical symmetry ratios to D'Arcy Thompson's quantitative plant morphology in On Growth and Form."
+        },
+        {
+          "repo": "turing",
+          "relation": "Bridges Fibonacci Lambdoma lattice steps to Turing's unimodular SL(2, Z) parastichy transition matrices."
+        },
+        {
+          "repo": "haeckel",
+          "relation": "Parallels trimerous, pentamerous, and hexamerous floral symmetry classes with Haeckel's promorphological symmetry plates."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-06",
+      "topic": "Paestum Doric temple column and entablature harmonic intervals",
+      "links": [
+        {
+          "repo": "hambidge",
+          "relation": "Contrasts rational harmonic Doric peristyle ratios (1:2, 6:13, 3:7) with Jay Hambidge's Dynamic Symmetry root-rectangle Greek temple analyses."
+        },
+        {
+          "repo": "euclid",
+          "relation": "Grounds architectural proportion ratios in classical Greek ratio theory (commensurable integer magnitudes)."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-07",
+      "topic": "Exact rational Scala (.scl), multi-channel MIDI SMF0, 16-bit WAV, and Web Audio Lambdoma Studio",
+      "links": [
+        {
+          "repo": "kepler",
+          "relation": "Audifies exact 3-, 5-, and 7-limit Ptolemaic and Pythagorean intervals studied in Harmonices Mundi Book III."
+        },
+        {
+          "repo": "wildberger",
+          "relation": "Defers all floating-point arithmetic strictly to the acoustic DAC/MIDI serialization boundary, keeping internal tuning algebra 100% rational."
+        }
+      ]
+    },
+    {
+      "entry_id": "KAYSER-08",
+      "topic": "Albert von Thimus (1868/1876) public-domain witnesses, GND 118721372 disambiguation & SLA-Kayser Bern",
+      "links": [
+        {
+          "repo": "nicomachus",
+          "relation": "Traces Thimus's 1868 philological reconstruction of the Lambdoma back to Nicomachus of Gerasa and Iamblichus."
+        },
+        {
+          "repo": "trees",
+          "relation": "Proves the exact Euler-totient ray cardinality |P^1_N| = 1 + 2 * sum_{k=2}^N phi(k) governing Lambdoma and Farey densities."
+        }
+      ]
+    }
+  ]
+}

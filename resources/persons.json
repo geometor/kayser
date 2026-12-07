@@ -1,0 +1,102 @@
+{
+  "persons": [
+    {
+      "id": "kayser",
+      "name": "Hans Kayser",
+      "dates": "1891–1964",
+      "gnd": "118721372",
+      "role": "German-Swiss Harmonic Theorist, Composer & Scholar of Pythagorean Harmonik",
+      "affiliation": "Buchau (b. 1 April 1891); Berlin, Vienna, Bolligen/Bern (d. 15 April 1964); Nachlass at Swiss Literary Archives (SLA-Kayser, Bern)",
+      "disambiguation": "Distinct from Egyptologist Hans Kayser (1911–1989, Hildesheim), literary scholar Wolfgang Kayser (1906–1960), and spectroscopist-physicist Heinrich Kayser (1853–1940).",
+      "summary": "Founder of modern Harmonik. Building directly on Albert von Thimus's 1868/1876 Lambdoma reconstruction and Victor Goldschmidt's 1901 crystallographic Law of Complication, Kayser developed a unified theory of musical-geometric proportions spanning acoustics, crystallography (Ektypik), botany (Harmonia Plantarum, 1943), Gothic straightedge canons (Ein harmonikaler Teilungs-Kanon, 1946), and Greek architecture (Paestum, 1958)."
+    },
+    {
+      "id": "thimus",
+      "name": "Albert Freiherr von Thimus",
+      "dates": "1806–1878",
+      "role": "German Jurist, Music Theorist & Historian of Ancient Harmonics",
+      "affiliation": "Aachen, Koblenz, Cologne",
+      "summary": "Author of the two-volume public-domain landmark Die harmonikale Symbolik des Alterthums (Vol. I 1868, BSB bsb10527783; Vol. II 1876, BSB bsb11761512), which recovered and geometrically diagrammed the Pythagorean Lambdoma from Iamblichus and Nicomachus—directly catalyzing Hans Kayser's life's work."
+    },
+    {
+      "id": "goldschmidt",
+      "name": "Victor Mordechai Goldschmidt",
+      "dates": "1853–1933",
+      "role": "German Mineralogist, Crystallographer & Harmonic Theorist",
+      "affiliation": "University of Heidelberg",
+      "summary": "Formulated the crystallographic Law of Complication (Über Harmonie und Complication, 1901, public domain), demonstrating that rational crystal-zone face indices emerge via Farey / Stern-Brocot mediants N_0 -> N_1 -> N_2 -> N_3 isomorphic to musical overtone/undertone intervals."
+    },
+    {
+      "id": "villard",
+      "name": "Villard de Honnecourt",
+      "dates": "fl. ca. 1225–1250",
+      "role": "Picard Master Mason & Architectural Draftsman",
+      "affiliation": "Northern France (Portfolio MS fr. 19093, Bibliothèque nationale de France)",
+      "summary": "Compiled the celebrated thirteenth-century Gothic lodge portfolio illustrating pure straightedge geometric subdivision rules ad quadratum, whose crossed-diagonal harmonic square inspired Kayser's 1946 Ein harmonikaler Teilungs-Kanon."
+    },
+    {
+      "id": "nicomachus",
+      "name": "Nicomachus of Gerasa",
+      "dates": "ca. 60–120 CE",
+      "role": "Neopythagorean Mathematician & Music Theorist",
+      "affiliation": "Gerasa (Roman Syria)",
+      "summary": "Author of the Introductio Arithmetica and Manual of Harmonics, transmitting the classical ratio tables (multiple, superparticular, superpartient) and the Perfect Musical Proportion 6 : 8 :: 9 : 12 linking arithmetic, geometric, and harmonic means."
+    },
+    {
+      "id": "kepler",
+      "name": "Johannes Kepler",
+      "dates": "1571–1630",
+      "role": "German Astronomer, Mathematician & Natural Philosopher",
+      "affiliation": "Graz, Prague, Linz",
+      "summary": "Author of Harmonices Mundi (1619) and Strena seu de Nive Sexangula (1611), grounding 5-limit just consonances in constructible regular polygons and linking harmonic ratios to planetary orbits and snow-crystal geometry."
+    },
+    {
+      "id": "staudt",
+      "name": "Karl Georg Christian von Staudt",
+      "dates": "1798–1867",
+      "role": "German Geometer & Founder of Metric-Free Projective Geometry",
+      "affiliation": "University of Erlangen",
+      "summary": "Established in Geometrie der Lage (1847) that harmonic quadruples (A, B; C, D) = -1 and complete quadrangle constructions require purely projective line-line incidence without circles or distance metrics."
+    },
+    {
+      "id": "klein",
+      "name": "Felix Christian Klein",
+      "dates": "1849–1925",
+      "role": "German Mathematician & Author of the Erlangen Program",
+      "affiliation": "Erlangen, Munich, Leipzig, Göttingen",
+      "summary": "Unified Euclidean, non-Euclidean, and projective geometries via transformation groups, illuminating the Lambdoma's Dur/Moll polarity as an exact projective involution in PGL(2, Q)."
+    },
+    {
+      "id": "schwabe",
+      "name": "Julius Schwabe",
+      "dates": "1892–1980",
+      "role": "Swiss Publisher, Scholar & Editor of Hans Kayser's Works",
+      "affiliation": "Basel (Benno Schwabe & Co.)",
+      "summary": "Longtime collaborator and Basel publisher of Kayser's core monographs (Harmonia Plantarum, Akroasis, Lehrbuch der Harmonik, Paestum) and co-steward of his scholarly circle."
+    },
+    {
+      "id": "haase",
+      "name": "Rudolf Haase",
+      "dates": "1920–2013",
+      "role": "German-Austrian Musicologist & Founder of the Hans-Kayser-Institut",
+      "affiliation": "University of Music and Performing Arts Vienna (mdw)",
+      "summary": "Founded the Hans-Kayser-Institut für harmonikale Grundlagenforschung at the mdw in Vienna (1967), systematically documenting Kayser's bibliography, Nachlass, and harmonic applications in crystallography, botany, and architecture."
+    },
+    {
+      "id": "haeckel",
+      "name": "Ernst Heinrich Philipp August Haeckel",
+      "dates": "1834–1919",
+      "role": "German Zoologist, Morphologist & Scientific Artist",
+      "affiliation": "University of Jena",
+      "summary": "Cataloged rotational and polyhedral natural symmetries in Kunstformen der Natur (1899–1904) and Generelle Morphologie, providing morphological counterparts to harmonic rotational orders."
+    },
+    {
+      "id": "thompson",
+      "name": "Sir D'Arcy Wentworth Thompson",
+      "dates": "1860–1948",
+      "role": "Scottish Mathematical Biologist & Classical Scholar",
+      "affiliation": "University of St Andrews",
+      "summary": "Author of On Growth and Form (1917, 1942), whose geometric analyses of Fibonacci phyllotaxis, logarithmic shells, and skeletal proportions parallel Kayser's Harmonia Plantarum."
+    }
+  ]
+}

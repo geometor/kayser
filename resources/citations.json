@@ -1,0 +1,85 @@
+{
+  "citations": [
+    {
+      "id": "thimus-1868",
+      "author": "Albert Freiherr von Thimus",
+      "year": "1868",
+      "title": "Die harmonikale Symbolik des Alterthums — Erste Abtheilung: Die esoterische Zahlenlehre und Harmonik der Pythagoreer",
+      "venue": "M. DuMont-Schauberg'sche Buchhandlung, Köln (1868)",
+      "bsb_id": "bsb10527783",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10527783",
+      "rights_note": "100% globally Public Domain (author d. 1878, published 1868). Primary historical witness for the Pythagorean Lambdoma table."
+    },
+    {
+      "id": "thimus-1876",
+      "author": "Albert Freiherr von Thimus",
+      "year": "1876",
+      "title": "Die harmonikale Symbolik des Alterthums — Zweite Abtheilung: Der technisch-harmonikale und theosophisch-kosmographische Inhalt der kabbalistischen Buchstaben-Symbole",
+      "venue": "M. DuMont-Schauberg'sche Buchhandlung, Köln (1876)",
+      "bsb_id": "bsb11761512",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb11761512",
+      "rights_note": "100% globally Public Domain (author d. 1878, published 1876)."
+    },
+    {
+      "id": "goldschmidt-1901",
+      "author": "Victor Goldschmidt",
+      "year": "1901",
+      "title": "Über Harmonie und Complication",
+      "venue": "Verlag von Julius Springer, Berlin (1901)",
+      "rights_note": "100% globally Public Domain (author d. 1933, published 1901). Primary witness for the crystallographic Law of Complication N_0 -> N_3."
+    },
+    {
+      "id": "kayser-corpus",
+      "author": "Hans Kayser (1891–1964, DNB GND 118721372)",
+      "year": "1926–1974",
+      "title": "Harmonic Works: Orpheus (1926), Der hörende Mensch (1932), Vom Klang der Welt (1937), Abhandlungen zur Ektypik harmonikaler Wertformen (1938), Harmonia Plantarum (1943), Akróasis (1946), Ein harmonikaler Teilungs-Kanon (1946), Lehrbuch der Harmonik (1950), Paestum (1958), Orphikon (posth. 1974)",
+      "venue": "Berlin, Zürich, Basel (Benno Schwabe & Co. / Occident-Verlag); Nachlass SLA-Kayser at Swiss Literary Archives (Bern)",
+      "gnd": "118721372",
+      "url": "https://d-nb.info/gnd/118721372",
+      "rights_note": "Under copyright in Switzerland/EU through Dec 31, 2034 (70 years p.m.a.) and in the US under URAA through 2028–2054. Zero verbatim text or scanned plates reproduced in this repository."
+    },
+    {
+      "id": "lilienfeld-1970",
+      "author": "Robert Lilienfeld (trans. of Hans Kayser)",
+      "year": "1970",
+      "title": "Akróasis: The Theory of World Harmonics",
+      "venue": "Plowshare Press, Boston (1970)",
+      "rights_note": "English translation under copyright through 2065. Referenced strictly for bibliographic completeness with zero copied prose."
+    },
+    {
+      "id": "sla-kayser",
+      "author": "Swiss Literary Archives (Schweizerisches Literaturarchiv)",
+      "year": "1964–present",
+      "title": "Nachlass Hans Kayser (Archive Signature: SLA-Kayser)",
+      "venue": "Swiss National Library (Schweizerische Nationalbibliothek), Bern, Switzerland",
+      "url": "https://www.helveticarchives.ch/",
+      "rights_note": "Authoritative archival finding aid for Hans Kayser (1891–1964, GND 118721372), complemented by the mdw Vienna Harmonik archive and Harmonik Zentrum Deutschland."
+    },
+    {
+      "id": "kepler-1619",
+      "author": "Johannes Kepler",
+      "year": "1619",
+      "title": "Harmonices Mundi Libri V",
+      "venue": "Johann Planck for Gottfried Tampach, Linz (1619)",
+      "repository": "geometor/kepler",
+      "rights_note": "Public Domain."
+    },
+    {
+      "id": "nicomachus-intro",
+      "author": "Nicomachus of Gerasa",
+      "year": "ca. 100 CE",
+      "title": "Introductio Arithmetica (Book II.28–29: The Perfect Musical Proportion)",
+      "venue": "Critical edition by Richard Hoche (Teubner, 1866)",
+      "repository": "geometor/nicomachus",
+      "rights_note": "Public Domain."
+    },
+    {
+      "id": "villard-1230",
+      "author": "Villard de Honnecourt",
+      "year": "ca. 1230",
+      "title": "Portfolio / Sketchbook (MS français 19093)",
+      "venue": "Bibliothèque nationale de France, Paris",
+      "rights_note": "Public Domain."
+    }
+  ]
+}
